@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-09-29T23:25:18.051Z",
+    "date": "2026-11-29T00:34:53.487Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -11,356 +11,543 @@
           "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f2fe608810b16b261f11e0cdea549878d0e43a49"
+        "snapshotId": "7f0cc53989e725eb5c1563a594b0ffd8a7c92ec5"
       },
       {
         "id": "policies-community-standards-adult-nudity-sexual-activity",
-        "fetch": "https://transparency.fb.com/policies/community-standards/adult-nudity-sexual-activity/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/adult-nudity-sexual-activity/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6839f9d569a5dcb5ed51bc19fd4a38be05244cc1"
+        "snapshotId": "35ae7469887e8e97eda7d2264ab16b7d4c06fbbd"
       },
       {
         "id": "policies-community-standards-child-sexual-exploitation-abuse-nudity",
-        "fetch": "https://transparency.fb.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "37a42cc4c73c5502d18bd44614fd849d3d4832c8"
+        "snapshotId": "70fa9314bab46e50d1fec6ac33aecc2555ea6a80"
       },
       {
         "id": "policies-community-standards-spam",
-        "fetch": "https://transparency.fb.com/policies/community-standards/spam/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/spam/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bf1c6dce81f83b439bbd69f857e36f9ff47b8bc9"
+        "snapshotId": "05016a0793b8fe68f700aac6defbfb6584d71b72"
       },
       {
-        "id": "policies-community-standards-fraud-and-scams",
-        "fetch": "https://transparency.meta.com/policies/community-standards/fraud-and-scams/",
+        "id": "policies-community-standards-prohibited-commercial-practices",
+        "fetch": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fc1ed2f5eecdbecf1062d93b09f25f8fd7e03cf8"
+        "snapshotId": "e64e82864737a42b5d4278d7c543fd60433408cd"
       },
       {
         "id": "policies-community-standards-account-integrity",
-        "fetch": "https://transparency.fb.com/policies/community-standards/account-integrity/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/account-integrity/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6e043f849be7205be801a6b1eeaef0afb0982a00"
+        "snapshotId": "b6cc591ed64410446ab2eadcf37c646a2ad1f056"
       },
       {
         "id": "policies-community-standards-authentic-identity-representation",
-        "fetch": "https://transparency.fb.com/policies/community-standards/authentic-identity-representation/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/authentic-identity-representation/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cb013e0aa10be331e2112ddd6b6e2cef093ea164"
+        "snapshotId": "f668957871eb3b203e13abe4ae023432b8a98836"
       },
       {
         "id": "policies-community-standards-inauthentic-behavior",
-        "fetch": "https://transparency.fb.com/policies/community-standards/inauthentic-behavior/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/inauthentic-behavior/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3dcc945865d14a5a74e9c8ec96f64b52efcdb8e8"
+        "snapshotId": "deeeca4626669efe2c59a4c672a5e3c78cdbc167"
       },
       {
         "id": "policies-community-standards-dangerous-individuals-organizations",
-        "fetch": "https://transparency.fb.com/policies/community-standards/dangerous-individuals-organizations/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "09f6f809172d805aced6a544d9f5e95e6f3873b1"
+        "snapshotId": "f9022e2305c7cd3f638f18b2fce65e65e50a2349"
       },
       {
         "id": "policies-community-standards-sexual-solicitation",
-        "fetch": "https://transparency.fb.com/policies/community-standards/sexual-solicitation/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/sexual-solicitation/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e486e1fefdf60028b1e56ff01cd5124dce44b88d"
+        "snapshotId": "c925719b4232ed83aaf2f9c6c98755e752f71848"
       },
       {
         "id": "policies-community-standards-restricted-goods-services",
         "fetch": "https://transparency.meta.com/policies/community-standards/restricted-goods-services/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8def7e332ca40e64984041661b1a302f63069c47"
+        "snapshotId": "2ff30d627a5566f207fbff23156e09ad291c04e2"
       },
       {
         "id": "policies-community-standards-adult-sexual-exploitation",
         "fetch": "https://transparency.meta.com/policies/community-standards/adult-sexual-exploitation/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1128b57a5731d6f43196ff1f2df15424fa852b5e"
+        "snapshotId": "223202584812bfdd3d239725571ebf6144d99401"
       },
       {
         "id": "policies-community-standards-violence-incitement",
-        "fetch": "https://transparency.fb.com/policies/community-standards/violence-incitement/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/violence-incitement/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "42c5c7c88416b0f21ce619a06e8f2f4c77e4dbe8"
+        "snapshotId": "a05ab1b09d8eff907665cb40fe758e626e6524c3"
       },
       {
         "id": "policies-community-standards-hateful-conduct",
         "fetch": "https://transparency.meta.com/policies/community-standards/hateful-conduct/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d3ed93f80650cb6aed64a5f58c4b7ab781fb5975"
+        "snapshotId": "52ddadbf77a3c315787cda805689b20dfabae7a3"
       },
       {
         "id": "policies-community-standards-bullying-harassment",
-        "fetch": "https://transparency.fb.com/policies/community-standards/bullying-harassment/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/bullying-harassment/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9e19e6844b2e8112f93105980927e3cf9ce2236d"
+        "snapshotId": "b46020734ee64aa59dfe176ea906ae09c019fe7a"
       },
       {
         "id": "policies-community-standards-suicide-self-injury",
-        "fetch": "https://transparency.fb.com/policies/community-standards/suicide-self-injury/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/suicide-self-injury/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b94a4983ac4940d7df0cb0ba0720ece5be08b62b"
+        "snapshotId": "9f2755e33826875304fea3a4fe64f4c423d729b5"
       },
       {
         "id": "policies-community-standards-violent-graphic-content",
-        "fetch": "https://transparency.fb.com/policies/community-standards/violent-graphic-content/",
+        "fetch": "https://transparency.meta.com/policies/community-standards/violent-graphic-content/",
         "select": [
-          {
-            "startBefore": "main",
-            "endBefore": "#user-experiences"
-          }
+          "main"
         ],
         "remove": [
-          "nav",
+          "[role=\"navigation\"]",
           "[href=\"#user-experiences\"]",
           "[href=\"#data\"]",
           "[href=\"#policy-details\"]",
-          "footer",
-          "div[role=\"tablist\"]"
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f047d956f18059a120cb9eb9d103fccb177f4d60"
+        "snapshotId": "c54ad2a7958039fe7d19f118efee5daf81f195af"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The \"end\" selector has no match in document in: {\"startBefore\":\"main\",\"endBefore\":\"#user-experiences\"}"
     ]
   }
 }
