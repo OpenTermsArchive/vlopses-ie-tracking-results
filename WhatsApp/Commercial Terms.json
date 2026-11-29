@@ -1,66 +1,130 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:16.581Z",
+    "date": "2026-11-29T01:07:34.077Z",
     "serviceName": "WhatsApp",
     "sourceDocuments": [
+      {
+        "id": "legal-WhatsApp-Terms-for-WhatsApp-Business-App",
+        "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-App",
+        "select": "#content-wrapper",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "f60eb4a7d95826441948a624b166b2585ceb2dec"
+      },
+      {
+        "id": "legal-WhatsApp-Terms-for-WhatsApp-Business-Platform",
+        "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-Platform",
+        "select": "#content-wrapper",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "9060169b0a711ae9d188473bb1eec69aa3779b3b"
+      },
+      {
+        "id": "policy",
+        "fetch": "https://whatsappbusiness.com/policy/",
+        "select": "main",
+        "remove": ".wp-block-wab-table-of-contents__toggle",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "646e9244177dd33da884e418515e57790d66c621"
+      },
       {
         "id": "legal-channels-business-terms",
         "fetch": "https://www.whatsapp.com/legal/channels-business-terms",
         "select": "#content-wrapper",
-        "remove": [
-          "[href='#top-of-page']"
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1717e5b1e29abd1ca5d3324b08c2bec78b04cea5"
+        "snapshotId": "f06c67063a841c58ceba6d5359897e8ce3a80af5"
       },
       {
-        "id": "legal-business-solution-terms",
-        "fetch": "https://www.whatsapp.com/legal/business-solution-terms",
-        "select": "#content-wrapper",
-        "remove": [
-          "[href='#top-of-page']"
+        "id": "legal-Meta-Terms-for-WhatsApp-Business-Platform",
+        "fetch": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b5a793413f33c0e979c12b3f216a11eb4e86e3a1"
+        "snapshotId": "2a6ffb4f6afe0aa44b4b429c1de4c01b5821d48e"
       },
       {
-        "id": "legal-business-terms",
-        "fetch": "https://www.whatsapp.com/legal/business-terms",
-        "select": "#content-wrapper",
-        "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "7d78268bc701766b94daf0423ab5636a8eb818ab"
-      },
-      {
-        "id": "legal-business-terms-for-service-providers",
-        "fetch": "https://www.whatsapp.com/legal/business-terms-for-service-providers",
-        "select": "#content-wrapper",
-        "remove": [
-          "[href='#top-of-page']"
+        "id": "legal-WhatsApp-Business-Platform-Cloud-API",
+        "fetch": "https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "15449ed5b5440a45ce3c01df3035a9fc3fa928ec"
+        "snapshotId": "d002c2996dda15a47921d7f8529464d40f65a0db"
       },
       {
-        "id": "legal-meta-terms-whatsapp-business",
-        "fetch": "https://www.whatsapp.com/legal/meta-terms-whatsapp-business",
-        "select": "#content-wrapper",
-        "remove": [
-          "[href='#top-of-page']"
+        "id": "legal-marketing-messages-API-for-WhatsApp",
+        "fetch": "https://www.facebook.com/legal/marketing-messages-API-for-WhatsApp",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2939be5dc433afef79818fe7965bce6c38956718"
+        "snapshotId": "ccf8d739642774b4ed5bd7656e86f77a8f520c95"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"#content-wrapper\" has no match in the web page at 'https://www.whatsapp.com/legal/business-solution-terms'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
-      "[extraction] Extract failed: The provided selector \"#content-wrapper\" has no match in the web page at 'https://www.whatsapp.com/legal/business-terms-for-service-providers'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
-      "[extraction] Extract failed: The provided selector \"#content-wrapper\" has no match in the web page at 'https://www.whatsapp.com/legal/meta-terms-whatsapp-business'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
