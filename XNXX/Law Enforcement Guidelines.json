@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-30T01:19:10.319Z",
+    "date": "2026-11-30T13:20:09.973Z",
     "serviceName": "XNXX",
     "sourceDocuments": [
       {
@@ -11,13 +11,8 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "10e88821a3982a873467227c2b53e4bdd29e8a9b"
+        "snapshotId": "a5eaf0965064a8633ad541d60584395002aaf56c"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/trusted-flaggers'"
-      ]
-    }
+    ]
   }
 }
