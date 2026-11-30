@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-a0dcb43a-5bae-4fda-b5e5-d0c20fd28532",
+  "runId": "ota-run-dfd3b989-0168-4dc8-8a9a-9bd47360baf3",
   "collectionId": "vlopses-ie",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-11-29T23:30:08.964Z",
-    "endDate": "2026-11-30T01:19:10.407Z",
+    "startDate": "2026-11-30T11:30:10.371Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "bd24093e0733d1a8d41ac495251dfb5aa12af8d2",
@@ -14,27 +14,17 @@
     "terms": 273
   },
   "tracked": {
-    "ok": 251,
-    "failed": 16
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 267,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Privacy Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Law Enforcement Guidelines"
-      }
-    ]
+    "reasonChanges": []
   },
-  "transientErrors": 5
+  "transientErrors": 0
 }
