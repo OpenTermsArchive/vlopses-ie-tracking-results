@@ -1,49 +1,30 @@
 {
-  "runId": "ota-run-446212d1-769e-4508-9aa0-1ac914831ad6",
+  "runId": "ota-run-6b5bbe84-e7c4-4544-9719-fc7a9f146876",
   "collectionId": "vlopses-ie",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-01T11:30:09.490Z",
-    "endDate": "2026-12-01T13:25:01.900Z",
+    "startDate": "2026-12-01T23:30:10.191Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "bd24093e0733d1a8d41ac495251dfb5aa12af8d2",
+    "commit": "eb4c851cf10b841b30d3f0b851eeeae4adb9bbee",
     "services": 27,
     "terms": 273
   },
   "tracked": {
-    "ok": 252,
-    "failed": 15
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 267,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Data Processor Agreement"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "XNXX",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Law Enforcement Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
