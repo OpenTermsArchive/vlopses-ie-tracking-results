@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:26:30.391Z",
+    "date": "2026-12-02T01:16:41.987Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -10,8 +10,13 @@
         "select": "main",
         "remove": "div.article-details-content__aside",
         "mimeType": "text/html",
-        "snapshotId": "8e1d5fde877e6eb056897fd85011f9c53f54e1a6"
+        "snapshotId": "5d1ffad04a8cf49f651b71c913368cf8c34e69f5"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1340284/linkedin-law-enforcement-data-request-guidelines'"
+      ]
+    }
   }
 }
