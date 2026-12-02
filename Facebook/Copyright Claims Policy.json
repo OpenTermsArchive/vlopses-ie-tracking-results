@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-10-26T00:15:12.697Z",
+    "date": "2026-12-02T00:09:56.283Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -17,15 +17,19 @@
           "img"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "758c3b266d0bcb9470b35e6e505876712064816f"
+        "snapshotId": "32c4c123774ca9f092be84c7cacd4fa12a639792"
       },
       {
         "id": "help-507663689427413",
@@ -33,268 +37,363 @@
         "select": [
           "[role=main]"
         ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
+        ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "74b20e7798daea226e2b8a8b086e612dd084cf2a"
+        "snapshotId": "4e6ce0b4dc9de909f8fbddda13439d09de660a53"
       },
       {
         "id": "help-1378807958858854",
         "fetch": "https://www.facebook.com/help/1378807958858854",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bd49eaae3143c0c201ee95c9ee48396f0dbe1e3d"
+        "snapshotId": "e920b1ac26e0ccaf1fa2610b74a5fba0fe5f026d"
       },
       {
         "id": "help-349534658401968",
         "fetch": "https://www.facebook.com/help/349534658401968",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c85bea60bc4589ffc46b1e7b6d8860edc82c64c1"
+        "snapshotId": "6067a25a332a859867df2cd1137b94db250707d0"
       },
       {
         "id": "help-1430594943641002",
         "fetch": "https://www.facebook.com/help/1430594943641002",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9324021d8ab6302c38420677c542209656b2410d"
+        "snapshotId": "5506826c0e204576ab33b4209fb2bd451e8787fe"
       },
       {
         "id": "help-1378621128898663",
         "fetch": "https://www.facebook.com/help/1378621128898663",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d9a06b1acff889501d935f820af919da1a501361"
+        "snapshotId": "5599e44aa12a1e8705166d3c40b7021dc8ad3198"
       },
       {
         "id": "help-1823502941230538",
         "fetch": "https://www.facebook.com/help/1823502941230538",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b88858292137e4d5535a31105f55bce491cd1aa4"
+        "snapshotId": "c8403a87e1b4e60bd887de4406c7540525df0dca"
       },
       {
         "id": "help-962020680598166",
         "fetch": "https://www.facebook.com/help/962020680598166",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3728987572b9c54017140ef3d3c67c5c74045804"
+        "snapshotId": "f6f8ef2a6de82349165bfe4ba4a933217b965a7d"
       },
       {
         "id": "help-719682678205946",
         "fetch": "https://www.facebook.com/help/719682678205946",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "10d8bdc25bb8600605738aff56031890859f6633"
+        "snapshotId": "8eb4f63e0d0b528e5c53675501860f185c77498b"
       },
       {
         "id": "help-339026683156879",
         "fetch": "https://www.facebook.com/help/339026683156879",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3e88257c0b20ecf38f41cc9a880612ae92060d4d"
+        "snapshotId": "ba9ce6a0b19bb93215c42d5503c50410bc5b6b3c"
       },
       {
         "id": "help-189778307789711",
         "fetch": "https://www.facebook.com/help/189778307789711",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7685c0aa37eb1111dbc20f0449f1e1da4ad18742"
+        "snapshotId": "47bd9a8def42f02f7fafc22d1faeb826c48e5de1"
       },
       {
         "id": "help-1900735080058381",
         "fetch": "https://www.facebook.com/help/1900735080058381",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "367aaf9a5a1837be21def9b3310ca92a50784523"
+        "snapshotId": "f110d6dca8333813d2af8ec15c3d4b89840c2905"
       },
       {
         "id": "help-350712395302528",
         "fetch": "https://www.facebook.com/help/350712395302528",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "160b1b35aee58696d1f0b7627ecd0a47aef9db9b"
+        "snapshotId": "4933ec1ef0fba7e0a8b3c7291df853e8568c9a10"
       },
       {
         "id": "help-191999230901156",
         "fetch": "https://www.facebook.com/help/191999230901156",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d6e58869952e32f35439ad9a7fe0d565e51828ad"
+        "snapshotId": "7e36c0f3fdbbc103f8e9c0ca98ec65a69a58415b"
       },
       {
         "id": "help-401678573192627",
@@ -303,187 +402,250 @@
           "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "39fa2fd14fe207f151ffd6c438d5b1958a9df134"
+        "snapshotId": "c6df5ba0f623ccd89149629db5134bb37c955a46"
       },
       {
         "id": "help-1250304721728220",
         "fetch": "https://www.facebook.com/help/1250304721728220",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "048edf3ac2fb44814ed7bc4cc45caf46fd4ec4b1"
+        "snapshotId": "8d25234a2f26fcc22762e9ed0639e103e46aa33d"
       },
       {
         "id": "help-1703586166530507",
         "fetch": "https://www.facebook.com/help/1703586166530507",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "157a7dd3d39ac737040937af30fa43e0f355d516"
+        "snapshotId": "695554cc1f90771852b23fcd4990f32ef78700b4"
       },
       {
         "id": "help-303715969677454",
         "fetch": "https://www.facebook.com/help/303715969677454",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9f83dbb629ad8282b0261b9fc2c1b762f4ac2725"
+        "snapshotId": "a852661cfe854eb62701174c6e8a3dea383b065a"
       },
       {
         "id": "help-493458120789098",
         "fetch": "https://www.facebook.com/help/493458120789098",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4bd39f0d0d8de9048cdbf4ae223ae3d3361fd1bf"
+        "snapshotId": "d8928ed9ec19d926be33b449ad9afed7d0e15865"
       },
       {
         "id": "help-258317347704209",
         "fetch": "https://www.facebook.com/help/258317347704209",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b631605a7551b4c4c01f1372141db986f80b692e"
+        "snapshotId": "f94149d1f7e51a0b7f09d68d7aafd8736083e3c2"
       },
       {
         "id": "help-150318481705777",
         "fetch": "https://www.facebook.com/help/150318481705777",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c87772b465107faa0ed2b0271674c19231459aae"
+        "snapshotId": "a8e7ee347cc047ffe7afefd00b0f5141529628eb"
       },
       {
         "id": "help-1206218382801108",
         "fetch": "https://www.facebook.com/help/1206218382801108",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "339879e6bffacba9801499498ba3457609456602"
+        "snapshotId": "6e865beea7c02015567473e5a839d9ba449abc78"
       },
       {
         "id": "help-509605252475371",
         "fetch": "https://www.facebook.com/help/509605252475371",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "91234fcea3a2aa28ca29b726b95edbd152d33d65"
+        "snapshotId": "34fc261402331c580639126cfb5f99804632379b"
       },
       {
         "id": "help-835772913244854",
@@ -492,19 +654,26 @@
           "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7a62ad401fee4b34b73f6ea7bf58bf8e90f38963"
+        "snapshotId": "e66299615b3d2ab7459094ec7ec12301f0cf0f75"
       },
       {
         "id": "help-1020633957973118",
@@ -517,351 +686,467 @@
           "#Related articles"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ba818eda4283873225de848070faae49f68d4847"
+        "snapshotId": "1b9789f9903af2aa2004594f4d7fcc215c7484e2"
       },
       {
         "id": "help-116772962146447",
         "fetch": "https://www.facebook.com/help/116772962146447",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1d0d4cf28dc5ab2d7d6164cc1af249a447631894"
+        "snapshotId": "55a8aed5ff38306dbfa7efa2db1cbe199023a200"
       },
       {
         "id": "help-1145592148881382",
         "fetch": "https://www.facebook.com/help/1145592148881382",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "558e0383ed68b84f9f99a4d5cc8d9373ccd4bdbe"
+        "snapshotId": "905f7d594b573086184e76853f261405e1d9739f"
       },
       {
         "id": "help-1388077314536976",
         "fetch": "https://www.facebook.com/help/1388077314536976",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "58c81eff0c97dec03a5f4da7b4159fe969e0522e"
+        "snapshotId": "eb733e7fc4a560ae3e0b4ac22df51ae50f38a652"
       },
       {
         "id": "help-697921770376427",
         "fetch": "https://www.facebook.com/help/697921770376427",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b409dd93c92e567e358a8149f7ab7c9770d8f4e3"
+        "snapshotId": "001f1bb2cc07472df9bdcb4e601d2e022a081030"
       },
       {
         "id": "help-308895412492789",
         "fetch": "https://www.facebook.com/help/308895412492789",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "334763e0819b0d8410c4f46085e26bfc1085a191"
+        "snapshotId": "b4489ecd7951d146df28f5b5fcf567600e29b954"
       },
       {
         "id": "help-337995452911154",
         "fetch": "https://www.facebook.com/help/337995452911154",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ad6cf3ef114bed7d9af05bddd67c67619208ccdd"
+        "snapshotId": "28407aafd908677141349d413b5fc49e7ecb9e36"
       },
       {
         "id": "help-225191540826940",
         "fetch": "https://www.facebook.com/help/225191540826940",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7258aac4d0650d1f9985e4c12b5ecaebbe35448f"
+        "snapshotId": "5a953739fe39eb4a27a9832884fdd155afa1bcc8"
       },
       {
         "id": "help-444933372561104",
         "fetch": "https://www.facebook.com/help/444933372561104",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bcbca13a0366438fbca39a06b06851b046f03f92"
+        "snapshotId": "3dbe070edfc2216beafc95fe4359ac70d4bfc706"
       },
       {
         "id": "help-365111110185763",
         "fetch": "https://www.facebook.com/help/365111110185763",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a56daf992c9c7f8cf932c612cde96b9c8435befc"
+        "snapshotId": "7ef2014075c5bcd101305b737db4120b0988d980"
       },
       {
         "id": "help-265723950293778",
         "fetch": "https://www.facebook.com/help/265723950293778",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ca223ef9f2d3356f7e447020c1a136f033c147ef"
+        "snapshotId": "825f2d0090d4cc646fd60006290a62bd8623c752"
       },
       {
         "id": "help-325058084212425",
         "fetch": "https://www.facebook.com/help/325058084212425",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ea7edf2dc38ecebdd9dd3a0c0c612a6967e76bce"
+        "snapshotId": "c753b7ae92e510c7811d1fbda2e5ccb2ecde3597"
       },
       {
         "id": "help-190268144407210",
         "fetch": "https://www.facebook.com/help/190268144407210",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "437e31c7f6bc26c1158ad83159c9e7e88a929287"
+        "snapshotId": "55c9af84dfb52b91d5c88142350bbc363c85bb01"
       },
       {
         "id": "help-231463960277847",
         "fetch": "https://www.facebook.com/help/231463960277847",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b0d0bfbcccf8b2d4ec34ea65e208532d80dff421"
+        "snapshotId": "049671c0b3a06ad95c387fef24e0cc75a349d9fd"
       },
       {
         "id": "help-297270237338088",
         "fetch": "https://www.facebook.com/help/297270237338088",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a02b52048d8faf711025b5d287ecb49e2faa1858"
+        "snapshotId": "7bd837a88011068438b19e9e8c15a4d878d3268c"
       },
       {
         "id": "help-364993690187480",
         "fetch": "https://www.facebook.com/help/364993690187480",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3cf7f8f476f34b6705ec0a84e776ad84ccf40096"
+        "snapshotId": "749f1ccfa066155ed02869c61b2d2dba2f53fc01"
       },
       {
         "id": "help-348831205149904",
         "fetch": "https://www.facebook.com/help/348831205149904",
         "select": [
-          "[role=main]"
+          "#help-center-faq-page-container"
         ],
         "remove": [
-          "fieldset",
-          "#Related articles"
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
         ],
         "filter": [
+          "expandHelpCenterExpandables",
           {
             "removeQueryParams": [
-              "h"
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
             ]
           }
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ee1907817d42a34619819f931ee663a507cf0f6f"
+        "snapshotId": "46a43880b4623917c224dc7eaeda3580cb8b82ba"
       }
     ]
   }
