@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T01:16:41.143Z",
+    "date": "2026-12-02T12:32:25.221Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "48709fc32ee3b79c96e661c94950b5a62c713d2f"
+        "snapshotId": "8c53a7409e2276eb24ac52ea5e3f8c11af263aeb"
       },
       {
         "id": "help-linkedin-answer-a1342754",
@@ -25,7 +25,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ff5c4236b5830ff8015378126861d6c46afc40b4"
+        "snapshotId": "4414e7a65e4460acc488c34333312bb9be8a29dc"
       },
       {
         "id": "help-linkedin-answer-a1342756",
@@ -36,7 +36,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e4b1b5ef8c198e8d9fcd69d1f315e840464fe2de"
+        "snapshotId": "9520e2e60764ba730c949afd9b314756ec9abfd3"
       },
       {
         "id": "help-linkedin-answer-a1336770",
@@ -47,7 +47,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3a3b5c6c0b287a48d53ab500779cf0043da02b36"
+        "snapshotId": "9e50939a745422dce5b87a54ec597262e932607e"
       },
       {
         "id": "help-linkedin-answer-a1349151",
@@ -58,7 +58,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0d54c6fa52394f95b52d95984fde4532c9dc0b28"
+        "snapshotId": "76d8f9578fbf879123707e076494951a22f3167e"
       },
       {
         "id": "help-linkedin-answer-a1342780",
@@ -69,7 +69,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8a49ba9b6be12235d564b9fb4e9cff1752647b9c"
+        "snapshotId": "02f0b191f3ee7b3eba24920bd018ec47f77bf609"
       },
       {
         "id": "help-linkedin-answer-a1340752",
@@ -80,7 +80,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3f9af3acec6c8c3564935b109b1ee336aca6de30"
+        "snapshotId": "ff30069db6595b3aada62eabf5428f1086fe26d4"
       },
       {
         "id": "help-linkedin-answer-a1338803",
@@ -91,7 +91,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f6b881d9139a1c1f032ce655d6cd55a60d6f6e29"
+        "snapshotId": "2c3f0b990567a814b70398bf658b3824c70e00a0"
       },
       {
         "id": "help-linkedin-answer-a1339812",
@@ -102,7 +102,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d52e5fdfb1fdc5d31295518438b4eb4295222b46"
+        "snapshotId": "f2e80dc08942db915aa90da3959da985053173ab"
       },
       {
         "id": "help-linkedin-answer-a1337770",
@@ -113,7 +113,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5c98343e6bc78cbdb71e39468d56cde0bf2685e0"
+        "snapshotId": "7f82b4deff92da84a6ae55a0532045a9055b625b"
       },
       {
         "id": "help-linkedin-answer-a1338800",
@@ -124,7 +124,7 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d49dbf7fc46d77b232fae09dbbd131f649a5cd4f"
+        "snapshotId": "f6a39a25ecd419a53a5faed0feccfe948a745774"
       },
       {
         "id": "help-linkedin-answer-a1338787",
@@ -135,22 +135,8 @@
           "[data-test-selector=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "339b50fcf51712d69b60ee8c241c2ae2e1cfe545"
+        "snapshotId": "ec47636a43f80040b81d1e038d4c6a23bd392f71"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1342754/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1342756/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1336770/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1349151/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1342780/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1340752/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1338803/'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1339812/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1337770/'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/a1338787/'"
-      ]
-    }
+    ]
   }
 }
