@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-02T13:22:31.886Z",
+    "date": "2026-12-03T01:16:39.958Z",
     "serviceName": "Zalando",
     "sourceDocuments": [
       {
@@ -10,14 +10,12 @@
         "select": [
           "#main-content"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "aecd92746eb6fa69020ea80fe346d5a77c95d9c8"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.zalando.ie/terms-giftcards/'"
-      ]
-    }
+    "reasons": [
+      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.zalando.ie/terms-giftcards/'"
+    ]
   }
 }
