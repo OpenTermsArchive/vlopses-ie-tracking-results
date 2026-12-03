@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-9d3084e0-3d14-4f6b-a989-fdf7d40cd0bf",
+  "runId": "ota-run-ff14727e-7a7c-4252-b5ce-7e9947af1228",
   "collectionId": "vlopses-ie",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-02T23:30:09.584Z",
-    "endDate": "2026-12-03T01:16:50.167Z",
+    "startDate": "2026-12-03T11:30:11.621Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "eb4c851cf10b841b30d3f0b851eeeae4adb9bbee",
@@ -14,56 +14,17 @@
     "terms": 273
   },
   "tracked": {
-    "ok": 246,
-    "failed": 21
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 267,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "In-App Purchases Policy"
-      },
-      {
-        "serviceId": "Zalando",
-        "termsType": "In-App Purchases Policy"
-      },
-      {
-        "serviceId": "Zalando",
-        "termsType": "Accessibility Statement"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Data Processor Agreement"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Commercial Terms"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Law Enforcement Guidelines"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
