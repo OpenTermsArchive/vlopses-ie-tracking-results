@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-02T12:54:46.405Z",
+    "date": "2026-12-03T12:59:48.346Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9fe3aec7d572d421ec96dde1bb4b102c60c6b2b9"
+        "snapshotId": "78a4304fa6fdaaaa0bd3addcb63b08fefeed00d1"
       },
       {
         "id": "privacy-transparency-community-guidelines-severe-harm",
@@ -27,7 +27,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "53ec5990e37e8aff0d04230c18fa173caba0f46d"
+        "snapshotId": "e7a28414a3615181e9fd8e40d797c5e597da153c"
       },
       {
         "id": "policy-policy-community-guidelines-threats-violence-harm",
@@ -39,7 +39,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "de42fba224d4335467d5839e56a06ad8e333055b"
+        "snapshotId": "85d94d9872e89f56f9fbfa1b0fd7b74f93f6d51e"
       },
       {
         "id": "policy-policy-community-guidelines-illegal-regulated-activities",
@@ -63,7 +63,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "325f6a85fd4b14bc1997a3d5983261d8b84444b6"
+        "snapshotId": "823de4b7a9350db7645e2b8e9a96380dc0f51b2a"
       },
       {
         "id": "policy-policy-community-guidelines-harassment-bullying",
@@ -75,7 +75,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a2cdd438009c93596921ff592de61b3430260f52"
+        "snapshotId": "63486010dffd11105c711045ebce25e76b5546a2"
       },
       {
         "id": "policy-policy-community-guidelines-sexual-content",
@@ -87,7 +87,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6854ce32e636ce2e2afd59814007d2ca6588fcd2"
+        "snapshotId": "88c62f5871e8e5d8fe79e28e3b2cd28d012d25db"
       },
       {
         "id": "policy-content-guidelines-recommendation-eligibility-recommendation-eligibility-false-deceptive-information",
@@ -99,11 +99,8 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "40e2ba972290314e1c37d9c4628bcafd33991d94"
+        "snapshotId": "73a7660a18aa7fbf0906de10e9f392a8ffeb1de8"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/transparency/community-guidelines/severe-harm'"
     ]
   }
 }
