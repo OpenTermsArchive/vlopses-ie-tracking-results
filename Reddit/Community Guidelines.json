@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-03T01:15:33.102Z",
+    "date": "2026-12-03T12:40:59.919Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b908dfe42ffa7d8030681e2522f255ac470e4abe"
+        "snapshotId": "01afdaa059f5ad8fd16bb7dc0dd529df5847494b"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8770ffdbbccc8ed9eb35c99692fcecf317b3dbdd"
+        "snapshotId": "0544f7c57997c100c573cdfebab8ed223b47e26c"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a642685950d24b4237cb9d90a4386ec9a881db6c"
+        "snapshotId": "adf6fef14a71cc22cbc709bf763bc741f5e66d3a"
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "823625465e7181f3906730becc83c0f060f87fc6"
+        "snapshotId": "117e5e12c82cc07ac6c7a9fef23404c3bd2eb819"
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -126,13 +126,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dd63f9e0cbf03bcd2699c769c3288599bd748502"
+        "snapshotId": "cdbd64d1ee0685763e21f8c99a80fbd1821a291e"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031206843156'"
-      ]
-    }
+    ]
   }
 }
