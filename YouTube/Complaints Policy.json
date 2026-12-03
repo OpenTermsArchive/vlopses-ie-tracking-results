@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T13:22:30.582Z",
+    "date": "2026-12-03T01:13:16.568Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a4ac68d0b2dd6d6960595d7210ca09729ab414bc"
+        "snapshotId": "45fad34baff0133f701cee7987e505b08df6dd41"
       },
       {
         "id": "youtube-answer-6156383",
@@ -34,13 +34,8 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b25c2341a95f1c917b7603cc81f737b51c3a3d63"
+        "snapshotId": "91aa9f1333d700964c38b14b7f0a64485886071a"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://support.google.com/youtube/answer/9996224'"
-      ]
-    }
+    ]
   }
 }
