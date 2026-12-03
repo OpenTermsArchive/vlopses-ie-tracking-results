@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:50.368Z",
+    "date": "2026-12-03T13:26:29.777Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -10,8 +10,13 @@
         "select": "main",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d89d6cfc28354dbbc429787a352c54f064239c62"
+        "snapshotId": "36beb1999ad0eb6e77b8d62f3c90f190e6f1320f"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/resources/accessibility'"
+      ]
+    }
   }
 }
