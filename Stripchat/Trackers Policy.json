@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T23:31:24.870Z",
+    "date": "2026-12-04T13:00:08.637Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -14,9 +14,12 @@
           "button",
           ".page-section-notes"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "35dddbee3b338c39d1c8617c951caf667795bd7b"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error ENETUNREACH occurred when trying to fetch 'https://stripchat.com/cookies-policy'"
     ]
   }
 }
