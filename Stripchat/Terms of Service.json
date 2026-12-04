@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T23:31:06.247Z",
+    "date": "2026-12-04T13:00:08.231Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -15,9 +15,12 @@
           "span",
           ".page-section-notes"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "1f029414c17183a833986d48e694d4186590ca6b"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error ENOTFOUND occurred when trying to fetch 'https://stripchat.com/terms'"
     ]
   }
 }
