@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-04T01:14:45.883Z",
+    "date": "2026-12-04T12:35:56.776Z",
     "serviceName": "Pinterest",
     "sourceDocuments": [
       {
@@ -12,11 +12,6 @@
         "mimeType": "text/html",
         "snapshotId": "31cf856916ec0b923d08801c95f3130bcdaf8245"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://policy.pinterest.com/en/developer-guidelines'"
-      ]
-    }
+    ]
   }
 }
