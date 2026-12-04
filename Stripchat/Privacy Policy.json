@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-29T23:31:19.124Z",
+    "date": "2026-12-04T13:00:08.517Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -14,9 +14,12 @@
           "button",
           ".page-section-notes"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "9bb74914a7d9e2855a70031a2bc54cf855caa998"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error ENETUNREACH occurred when trying to fetch 'https://stripchat.com/privacy'"
     ]
   }
 }
