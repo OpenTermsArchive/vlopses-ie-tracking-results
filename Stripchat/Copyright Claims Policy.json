@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-04T13:00:08.390Z",
+    "date": "2026-12-05T00:56:10.437Z",
     "serviceName": "Stripchat",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           "button",
           ".page-section-notes"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d5249b89b64190eb1591b3a2bbf4c52f12482887"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error ENOTFOUND occurred when trying to fetch 'https://stripchat.com/dmca'"
     ]
   }
 }
