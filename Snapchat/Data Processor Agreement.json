@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-06T00:53:20.283Z",
+    "date": "2026-12-06T13:01:48.484Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -27,11 +27,8 @@
         "fetch": "https://www.snap.com/terms/data-transfer-agreement",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "74ce4e1ff76f5eb8b63c6404700778eb250ca1a1"
+        "snapshotId": "42abb73fc7aeae45905a66e12236ac025069e71a"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/data-transfer-agreement'"
     ]
   }
 }
