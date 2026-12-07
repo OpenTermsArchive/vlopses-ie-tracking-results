@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-06T13:30:30.196Z",
+    "date": "2026-12-07T00:42:53.096Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "350f3f81debe0489cd978850f974e45812bc6a18"
+        "snapshotId": "725f76683c9c67d055465487332ddd702210c9d2"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -168,7 +168,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f3c8bf3c0c89aa199e0294881763492c5b50bf0f"
+        "snapshotId": "63183cf24e14ebad4a55a4f0a3efdb6ef1efe6d1"
       },
       {
         "id": "hc-en-us-articles-360043075352-Do-not-share-sexual-or-suggestive-content-involving-minors-or-engage-in-any-predatory-or-inappropriate-behavior-with-minors",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b388ce7d4ae431484d79057d98569c1ad48257de"
+        "snapshotId": "72657c0061c3f79c9fd62ef786ce155bdd4c3893"
       },
       {
         "id": "hc-en-us-articles-17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "51c8d6d49757c913c80b26fa35d1728a4f756340"
+        "snapshotId": "59ac29118f7b9308993855420575a9a1f7fb307e"
       },
       {
         "id": "hc-en-us-articles-41180423371156-Manipulated-Content-and-Misleading-Behavior",
@@ -231,7 +231,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "63361f13d7c7f0e2a199a6735777a919f644a139"
+        "snapshotId": "55c36eee4847ce7e1b7a25119cfe33d81d7a1303"
       },
       {
         "id": "hc-en-us-articles-360043075032-Impersonation",
@@ -380,11 +380,6 @@
         "mimeType": "text/html",
         "snapshotId": "2b4f3e4c386b31ebf516299b3748bdf592bf7577"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360045715951-Hate'"
-      ]
-    }
+    ]
   }
 }
