@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T01:14:12.623Z",
+    "date": "2026-12-09T12:46:51.283Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6aa2b4578317d5bc6822911a017efad958daa9de"
+        "snapshotId": "32cc7bd6b80c1e1aa150853f7cd8ab89ed737609"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -46,11 +46,6 @@
         "mimeType": "text/html",
         "snapshotId": "c6546d1cc8398f44a75cdd858250bd367d008f64"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23595536875796-Digital-Services-Act-DSA-Information-for-EU-users'"
-      ]
-    }
+    ]
   }
 }
