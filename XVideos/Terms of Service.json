@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-08T13:23:11.463Z",
+    "date": "2026-12-09T01:11:07.852Z",
     "serviceName": "XVideos",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "12d946461cdb2a5bd0a577513bfc261e2da09480"
+        "snapshotId": "db4114d8bb93c503d4de02b02a2e06b3b2f8cdec"
       },
       {
         "id": "account-status",
@@ -20,7 +20,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e022f6e6f33a93c1abb822c4d10606273cb317b4"
+        "snapshotId": "b810d5a403743eb1a2e6f55382975664814fdce6"
       },
       {
         "id": "legal-tos",
@@ -28,12 +28,9 @@
         "select": [
           "#main"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "db4114d8bb93c503d4de02b02a2e06b3b2f8cdec"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xvideos.red/legal/tos'"
     ]
   }
 }
