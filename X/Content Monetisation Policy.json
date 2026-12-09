@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T01:14:42.047Z",
+    "date": "2026-12-09T13:15:36.995Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -12,11 +12,6 @@
         "mimeType": "text/html",
         "snapshotId": "0af9c70b1c35d2b46cf6cedcffdfb1d7d5f46a18"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/content-monetization-standards'"
-      ]
-    }
+    ]
   }
 }
