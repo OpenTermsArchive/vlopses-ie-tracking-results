@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-07T00:48:42.516Z",
+    "date": "2026-12-10T13:21:48.938Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -15,9 +15,12 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "32b56c018681aa3804a8acbc50bdb1d9e3ccf405"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23511859482388-Reddit-s-Approach-to-Content-Recommendations'"
     ]
   }
 }
