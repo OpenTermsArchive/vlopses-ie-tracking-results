@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-10T00:50:56.412Z",
+    "date": "2026-12-10T12:53:37.928Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -13,22 +13,25 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ca2f775f9e6d40791dd57c181292faf166e2f27f"
+        "snapshotId": "610a5dbf84da1d446378a88781f75644a18187eb"
       },
       {
         "id": "terms-data-sharing-agreement",
         "fetch": "https://www.snap.com/terms/data-sharing-agreement",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "7ec0d2f0d0aceb49eb000a887ee27e91d5b15888"
+        "snapshotId": "6683866099301006041c81a27223589ad6f03117"
       },
       {
         "id": "terms-data-transfer-agreement",
         "fetch": "https://www.snap.com/terms/data-transfer-agreement",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "657e1fd0951817b1f7a6129ce4f332e0c92e807d"
+        "snapshotId": "b2e98fea34b0564a459118efb451f7e0a2485cc4"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/data-sharing-agreement'"
     ]
   }
 }
