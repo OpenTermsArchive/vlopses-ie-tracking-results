@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-03T13:25:09.490Z",
+    "date": "2026-12-10T13:22:21.946Z",
     "serviceName": "Zalando",
     "sourceDocuments": [
       {
@@ -14,8 +14,13 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5704d341e5cceaadb8e82874718c14784186628e"
+        "snapshotId": "c0b6b70072e95cb1f27721e6acab78fb710ee4a5"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.zalando.ie/accessibility-statement/'"
+      ]
+    }
   }
 }
