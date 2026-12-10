@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T13:22:58.255Z",
+    "date": "2026-12-10T00:57:10.195Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fe4f963bc0c78bc3cbbda289a24372e71822374b"
+        "snapshotId": "ce6b933a48cd69c533ae80e9ae479ac5dcb6f28c"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4757194184217bd67b703ebe9138d3ba46825754"
+        "snapshotId": "b17b7643087636e3d6910d2b9b9dfaae5723b905"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7752b4d071a8cfb8a9429e272fdda34a76f4ddfd"
+        "snapshotId": "fcf50e0fc685118c224b7a6f08e85094a08a2004"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7b9a66c9a3806f699c12d3a3dc267de83414f549"
+        "snapshotId": "8cfeff15bead0283f8f8148d2fbb1f5d9fdce765"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3b53594f7206edc544f7397de83ecfd57a98063b"
+        "snapshotId": "f38c5c849143e3f45a3062068a27d72dc992041d"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cb61ee1ae89387f1ca933b0ebe50b5185574e736"
+        "snapshotId": "4d7132ca6a1c45c46939d0c00aa2b2aec3dcb229"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d709ae018d200b1ae5fee78ccb9c5f409cca4bd3"
+        "snapshotId": "c33ea2270c8419063edfaffe219c4b1d035b29f0"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e576d360b288e186a5efa4f6081de04868c7c44b"
+        "snapshotId": "4331ad61cb1fb9b5b229d98e4520c5f948dd581f"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c94edf4b5eb907bc9559490aa776b2fe63132f70"
+        "snapshotId": "e6d561dd61625310b58e360dffed6183b2b2f915"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2485d2e5dbcd9eae7e7fa9e398e9b5a2282c46d1"
+        "snapshotId": "37af7cdd0988e1980c5a0b18d83a19ed76f8e1a3"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1aa52cc3dfb3f00e3d52a4ba954b8e6e2e9922d4"
+        "snapshotId": "4c12e98da104b374fd7be784a571df0af8b900f0"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,13 +170,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "05d063a3617314acb02ee51ccd06e9c21f3f9d1e"
+        "snapshotId": "0e7e056e4ccfaa45ba7e2cac8da3de1aa838182e"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/community-principles/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
