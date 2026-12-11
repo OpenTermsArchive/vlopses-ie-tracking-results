@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-11T00:42:58.846Z",
+    "date": "2026-12-11T13:19:40.458Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a15a38b0a0e754bf1d573f452dbaadf1a686dbf6"
+        "snapshotId": "58fe55031f284b7e860d4cef8a0cec43e112ebcf"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d2880bbd6ffed81f6bf4108f9e7b262871885645"
+        "snapshotId": "29f7d2ab8304a6f2ba16ba458da81a01b8710849"
       },
       {
         "id": "hc-en-us-articles-360045715951-Hate",
@@ -357,7 +357,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5711a24a23911a498ae1f2258bbafdee2223b1f0"
+        "snapshotId": "c8dd3589eba2dfadfe10c2647cddbe605c2ca431"
       },
       {
         "id": "hc-en-us-articles-360043069012-Quarantined-Communities",
@@ -380,6 +380,12 @@
         "mimeType": "text/html",
         "snapshotId": "adb6b848320dc66513cb30e5f482669a251a5056"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam'",
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043066452-Is-posting-someone-s-private-or-personal-information-okay'"
+      ]
+    }
   }
 }
