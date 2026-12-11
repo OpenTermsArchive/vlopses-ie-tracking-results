@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-11T00:50:46.318Z",
+    "date": "2026-12-11T12:53:05.666Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -26,7 +26,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "178848bacf79df6fb837677f04d94856812084c3"
+        "snapshotId": "755f35beb8f2710bd4da815ab6d02fc18ea21761"
       },
       {
         "id": "privacy-privacy-policy-chd-privacy-policy",
@@ -51,7 +51,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d4ab7ae5a4a4407ed572964c0c02319183659e1e"
+        "snapshotId": "7a4e0a92ffdeba692a5cae80416ac7b097afd7d0"
       },
       {
         "id": "privacy-privacy-by-product",
@@ -64,7 +64,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "82ed0267619fa628f22c155520d5777f3b3bbcb2"
+        "snapshotId": "d92b887e15d192b98590faadedb59437a9ebff73"
       },
       {
         "id": "privacy-your-information",
@@ -77,32 +77,29 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f3310aa28b855560a25d8f868acb91086611842b"
+        "snapshotId": "eff22163b03376246c4960ebb1a58f332914cc6b"
       },
       {
         "id": "terms-personal-data",
         "fetch": "https://www.snap.com/terms/personal-data",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "8ba49e48c4873648b628c15e94ac8a8de939bd25"
+        "snapshotId": "61e4554b6a36c15b74f043f1f4926f9012460243"
       },
       {
         "id": "terms-standard-contractual-clauses",
         "fetch": "https://www.snap.com/terms/standard-contractual-clauses",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "e162f138e857ed1f55fc9158a0f728352e075e95"
+        "snapshotId": "e68a9bd9f744d93f5ca8388d3f5dbaa7d4bb59f2"
       },
       {
         "id": "terms-eea-c-c-scc",
         "fetch": "https://www.snap.com/terms/eea-c-c-scc",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "6ce1880d17e236fb34523f0015ca6d24093d30a4"
+        "snapshotId": "298eea6c6a5e6d24ed0163e4c04db7769cea4f58"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/your-information'"
     ]
   }
 }
