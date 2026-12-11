@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-11T00:51:06.828Z",
+    "date": "2026-12-11T12:53:29.293Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,7 +9,7 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "c9bad72789549898a7cd10e4b0d828e0e5da4df3"
+        "snapshotId": "50ae7e6b80570ae0a15e7f8e20df9a9547342c68"
       },
       {
         "id": "terms-snap-audience-match",
@@ -23,43 +23,47 @@
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "33cb9e9faf9ab7d99891b3f60070fce5ac6e20b2"
+        "snapshotId": "6b00ee3e9564364bfc9f0260ce66b7608a398fd8"
       },
       {
         "id": "terms-catalog",
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "e49abf4024c349db1e10c6de52634b07a38af0f0"
+        "snapshotId": "40928861dac31c6bab5c774f282c8e0c8eb2f218"
       },
       {
         "id": "terms-self-serve-advertising",
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "411d30f09774bae938a2c8d1cc522ec30d015d89"
+        "snapshotId": "275a5b1366c39c6f052a4dd6a3376022e0fd7019"
       },
       {
         "id": "terms-local",
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "c2eaaf65aa7ef6c3491d86fbf8bee53101e5d9b6"
+        "snapshotId": "5f65f32d06b1eb5c8b96978fb471640e1bf1bd59"
       },
       {
         "id": "terms-business-services",
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "3c057fddb4aa48e36e875ef25906157eb3917fa5"
+        "snapshotId": "e2b577fce12940441376152f0105305489fd4d0a"
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "8c0b99ac1ea845f8e82e46aa8de62446179ed522"
+        "snapshotId": "bc6b351f1357a6a5d6e3f2316de32994a0ad743e"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'"
     ]
   }
 }
