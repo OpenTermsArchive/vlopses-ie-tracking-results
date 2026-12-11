@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-10T12:53:43.923Z",
+    "date": "2026-12-11T00:51:06.828Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,14 +9,14 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "348e18a31f9b7f1c234894f71a1b52d5f98f4a10"
+        "snapshotId": "c9bad72789549898a7cd10e4b0d828e0e5da4df3"
       },
       {
         "id": "terms-snap-audience-match",
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a9dbce2764144e793e26c70254675864d61cabb9"
+        "snapshotId": "ebee70dc73b9f5c12d61a62b5070b7ae0278d306"
       },
       {
         "id": "terms-cst",
@@ -60,9 +60,6 @@
         "mimeType": "text/html",
         "snapshotId": "8c0b99ac1ea845f8e82e46aa8de62446179ed522"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-audience-match'"
     ]
   }
 }
