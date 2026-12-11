@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-10T01:15:51.624Z",
+    "date": "2026-12-11T00:44:35.160Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "53a7adc4b2dabbc18e636c4cd8380d02b11c47a3"
+        "snapshotId": "cc4fe43aa241d4cfa61e6daaee144b893097dada"
       },
       {
         "id": "hc-en-us-articles-25476777729556-Trademark-overview",
@@ -30,13 +30,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8e4db2b24ca2425408b68296afba9a9b4108e62a"
+        "snapshotId": "9716e54fcdc90c3e26795a6806f7a241d85abf52"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/25476777729556-Trademark-overview'"
-      ]
-    }
+    ]
   }
 }
