@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-12T00:49:32.629Z",
+    "date": "2026-12-12T12:53:37.706Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,14 +9,14 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "50ae7e6b80570ae0a15e7f8e20df9a9547342c68"
+        "snapshotId": "8724f229c7146be2836ae43b5c5697c1c0508cb5"
       },
       {
         "id": "terms-snap-audience-match",
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "0353394972ca436108107997b6f4118db22de064"
+        "snapshotId": "68aecfec3d6844c5935fdc113a375fe5857c48d1"
       },
       {
         "id": "terms-cst",
@@ -44,7 +44,7 @@
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "66446b89d1ced46f5be6f119e32be27a270352d6"
+        "snapshotId": "aa0cc4368f2e583c416b3f964f2b912195ba047b"
       },
       {
         "id": "terms-business-services",
@@ -58,12 +58,11 @@
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "73ca668a9438d23d9d257ca650d9f53faeeacc1f"
+        "snapshotId": "379e29cde7682f4249a95b0df6120d3ca39003e6"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/local'"
     ]
   }
 }
