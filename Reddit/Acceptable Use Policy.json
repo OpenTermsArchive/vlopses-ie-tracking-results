@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-11T13:19:40.458Z",
+    "date": "2026-12-12T00:41:09.175Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a69624893a7f90f3bb63c3b554012dab2bef68f5"
+        "snapshotId": "074349018c0c103db9203c729c500b2d35bd9d4a"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ae4970295fa21ab4c7f0d1594649409ef72f622b"
+        "snapshotId": "b41ec97524e22062a4685ede217a71a1d36e8d5c"
       },
       {
         "id": "hc-en-us-articles-360043504811-What-is-ban-evasion",
@@ -380,12 +380,6 @@
         "mimeType": "text/html",
         "snapshotId": "adb6b848320dc66513cb30e5f482669a251a5056"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043066452-Is-posting-someone-s-private-or-personal-information-okay'"
-      ]
-    }
+    ]
   }
 }
