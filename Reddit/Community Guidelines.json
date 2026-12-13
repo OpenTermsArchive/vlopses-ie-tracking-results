@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-11T00:34:58.399Z",
+    "date": "2026-12-13T01:10:26.791Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "345a850c1e83a14376fb103cf64957703414a92f"
+        "snapshotId": "4d4a09aa590fc8da1708ae513c2a7fd058d778a9"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -128,6 +128,11 @@
         "mimeType": "text/html",
         "snapshotId": "af752104192d0456df3e7e7bbbbc61f1ec99cf5d"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031272792084'"
+      ]
+    }
   }
 }
