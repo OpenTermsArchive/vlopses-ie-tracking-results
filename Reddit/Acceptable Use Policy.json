@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-12T00:41:09.175Z",
+    "date": "2026-12-13T13:16:20.037Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "58fe55031f284b7e860d4cef8a0cec43e112ebcf"
+        "snapshotId": "3061e5464bd9b785ba7eb247809cd8fa4e648e2d"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "074349018c0c103db9203c729c500b2d35bd9d4a"
+        "snapshotId": "430a9ba3c5211d6ee6cc0f53b16c43171ab728d7"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -252,7 +252,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c4ce2380bdedb45d5fb5316f8c337a35fbb10565"
+        "snapshotId": "f8ae5d709ca28e44cde50cd4a78e73a308a0d8f6"
       },
       {
         "id": "hc-en-us-articles-360043513471-Illegal-or-Prohibited-Transactions",
@@ -294,7 +294,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7f425b4266f36528ed19ee02a9eb5cf5b63a9e46"
+        "snapshotId": "12fe437dc816f49530d32e4060a4ae0f0af56ade"
       },
       {
         "id": "hc-en-us-articles-360043513691-External-Links-to-Vendors-of-Alcohol-Tobacco-or-Controlled-Substances",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b41ec97524e22062a4685ede217a71a1d36e8d5c"
+        "snapshotId": "10e00cbeae5e1c86cdd836e1393b8768f119b2ab"
       },
       {
         "id": "hc-en-us-articles-360043504811-What-is-ban-evasion",
@@ -380,6 +380,11 @@
         "mimeType": "text/html",
         "snapshotId": "adb6b848320dc66513cb30e5f482669a251a5056"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360045715951-Hate'"
+      ]
+    }
   }
 }
