@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-13T01:10:26.791Z",
+    "date": "2026-12-13T12:34:32.690Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -128,11 +128,6 @@
         "mimeType": "text/html",
         "snapshotId": "af752104192d0456df3e7e7bbbbc61f1ec99cf5d"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031272792084'"
-      ]
-    }
+    ]
   }
 }
