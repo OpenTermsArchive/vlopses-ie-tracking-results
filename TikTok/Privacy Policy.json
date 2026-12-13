@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-12T13:17:44.579Z",
+    "date": "2026-12-13T00:49:58.436Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -9,27 +9,22 @@
         "fetch": "https://www.tiktok.com/legal/page/eea/privacy-policy/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "8c3bd1d5f3225d4c32a7abbebf21a51d00205681"
+        "snapshotId": "4b7b28e62e25bd586d24f7cf0c3fc03c83e3bef3"
       },
       {
         "id": "legal-page-global-privacy-policy-for-younger-users-en",
         "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "12be65d636d81b9bee5e798d10c5af2ebb2111c8"
+        "snapshotId": "6a7073135e24be0393fa2f4a85b3173b572be3bc"
       },
       {
         "id": "legal-page-global-tiktok-ad-network-privacy-policy-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tiktok-ad-network-privacy-policy/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "07355e6a97225fe841a9ea706cd81cc4528acc23"
+        "snapshotId": "141d4c44af8277b2e7c63bb5b9042e02a659bf72"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en'"
-      ]
-    }
+    ]
   }
 }
