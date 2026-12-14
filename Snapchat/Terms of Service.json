@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-13T12:50:21.045Z",
+    "date": "2026-12-14T00:47:37.794Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bcd6e302800bfebe6344f274476e4bd9144b59a8"
+        "snapshotId": "7e7aad10f7d263c6c593834333a833f7fa659b6f"
       },
       {
         "id": "terms-paid-features",
@@ -25,7 +25,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7320231f74e42b587fe8d0f01ee2d869139edbbd"
+        "snapshotId": "dc4aa623ca6415159dfaaa466cbc9d13e32ed91d"
       },
       {
         "id": "terms-my-selfie",
@@ -36,7 +36,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0d9feb91b4012c3883ea2d11f2f497a743cc443c"
+        "snapshotId": "2bc3735ea5f1fbbc0f720f9e4656cebccb726cb4"
       },
       {
         "id": "policies-pcd",
@@ -58,7 +58,7 @@
           ".footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "25e48b6a28629e0408036cf516f54ba0194ec349"
+        "snapshotId": "1f0d933a9052b5d7760a0fd832524c33ef2054f8"
       },
       {
         "id": "terms-lens-studio-terms",
@@ -76,11 +76,8 @@
         "fetch": "https://www.snap.com/terms/ai-tools",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "ef498b05eb20a33739ffc54e8e5c64ef16695599"
+        "snapshotId": "b4c18f11b993fb9161db495c8170f52631ed415c"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/ai-tools'"
     ]
   }
 }
