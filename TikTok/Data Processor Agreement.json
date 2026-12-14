@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-20T01:02:18.991Z",
+    "date": "2026-12-14T01:16:00.268Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
           "#policy-card"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2bb4ebab0e3902b7a82d6115ba4a9ab44b5cde7c"
+        "snapshotId": "eeb2650712d72dd2cc4bb339b14fc1faa2be75bc"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/tiktok-data-sharing-agreement/en'"
+      ]
+    }
   }
 }
