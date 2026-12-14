@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-13T13:16:20.037Z",
+    "date": "2026-12-14T00:40:12.403Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -168,7 +168,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c41d537d5d8545a6ab2778c9733ba821fd5c1b36"
+        "snapshotId": "151f3c9c7f424f513f33442a71e918e54b1fe739"
       },
       {
         "id": "hc-en-us-articles-360043075352-Do-not-share-sexual-or-suggestive-content-involving-minors-or-engage-in-any-predatory-or-inappropriate-behavior-with-minors",
@@ -380,11 +380,6 @@
         "mimeType": "text/html",
         "snapshotId": "adb6b848320dc66513cb30e5f482669a251a5056"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360045715951-Hate'"
-      ]
-    }
+    ]
   }
 }
