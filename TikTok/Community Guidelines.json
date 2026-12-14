@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-13T12:57:00.234Z",
+    "date": "2026-12-14T01:15:22.900Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -172,6 +172,11 @@
         "mimeType": "text/html",
         "snapshotId": "0e7e056e4ccfaa45ba7e2cac8da3de1aa838182e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety?cgversion=2025H2update'"
+      ]
+    }
   }
 }
