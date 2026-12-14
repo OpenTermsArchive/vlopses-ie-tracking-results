@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-13T13:16:40.227Z",
+    "date": "2026-12-14T12:57:24.530Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -11,13 +11,8 @@
           "#policy-card"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b4ffd8593ceda3f30fbd5c49a68bdeca146e209f"
+        "snapshotId": "65f19d69c9611d3f5a615fe538e2929c569c8cbf"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/eea/virtual-items/en'"
-      ]
-    }
+    ]
   }
 }
