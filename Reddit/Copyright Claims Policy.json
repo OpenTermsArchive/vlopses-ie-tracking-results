@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T01:13:58.970Z",
+    "date": "2026-12-16T12:43:40.945Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "41bc88afcf93d7db1cb510ade3bafff513550181"
+        "snapshotId": "ba0b68fc2296bdef37e7b6acf3c92b5ce1ce3d01"
       },
       {
         "id": "hc-en-us-articles-25476777729556-Trademark-overview",
@@ -30,13 +30,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "199de3081e523d8c2454539f8c7805d618a6ddfa"
+        "snapshotId": "ef72de60a2d4b311639e05f04d95a51c1fb64d3c"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043076292-Copyright-overview'"
-      ]
-    }
+    ]
   }
 }
