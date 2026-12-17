@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T13:19:40.602Z",
+    "date": "2026-12-17T00:55:27.517Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ce6b933a48cd69c533ae80e9ae479ac5dcb6f28c"
+        "snapshotId": "18f4a411c6207b13d6a0936a396b91f6b039df46"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b17b7643087636e3d6910d2b9b9dfaae5723b905"
+        "snapshotId": "0a58a500371bb8b73c573cbd878e8b41c40661ed"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fcf50e0fc685118c224b7a6f08e85094a08a2004"
+        "snapshotId": "3418b8cb88679cc8d8c195f831eeb8757ccfa27a"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8cfeff15bead0283f8f8148d2fbb1f5d9fdce765"
+        "snapshotId": "8d294ae130f1b0c4eef26d08cdaf0d3b6568dc9d"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f38c5c849143e3f45a3062068a27d72dc992041d"
+        "snapshotId": "a4ab129e9c8d8ad3e26cb6acd0e6459107807e77"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d7132ca6a1c45c46939d0c00aa2b2aec3dcb229"
+        "snapshotId": "1b45c662ac33c76a85d751595910ac91ee93ecba"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c33ea2270c8419063edfaffe219c4b1d035b29f0"
+        "snapshotId": "fc6c9ba09dba3f8d9985cdc38270c3452adf45da"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4331ad61cb1fb9b5b229d98e4520c5f948dd581f"
+        "snapshotId": "08ca5c6676f1a45958d7df9066e8d3865b7dc98f"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e6d561dd61625310b58e360dffed6183b2b2f915"
+        "snapshotId": "c89a8e49705473427a6caa41a6998cf5e8b64565"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "37af7cdd0988e1980c5a0b18d83a19ed76f8e1a3"
+        "snapshotId": "5dc22c7c521abb7ccbbe63022c44a86315566f43"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4c12e98da104b374fd7be784a571df0af8b900f0"
+        "snapshotId": "f76090b866b78c3e41d30407b0ff43577af07a79"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,13 +170,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0e7e056e4ccfaa45ba7e2cac8da3de1aa838182e"
+        "snapshotId": "77e52449ed256c4ed5551497a3e2acdac731e80e"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
