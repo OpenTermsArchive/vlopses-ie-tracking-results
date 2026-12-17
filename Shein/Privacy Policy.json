@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T13:16:25.758Z",
+    "date": "2026-12-17T00:47:24.366Z",
     "serviceName": "Shein",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5a2e44bf81799ac2f6d7d9bdcaa524270d168c29"
+        "snapshotId": "c14f7ea8057b1fd0f765290eb8fa75670f246c04"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://eur.shein.com/Consumer-Privacy-Notice-s-101.html'"
-      ]
-    }
+    ]
   }
 }
