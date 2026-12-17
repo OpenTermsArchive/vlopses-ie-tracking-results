@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T13:16:09.138Z",
+    "date": "2026-12-17T00:41:31.624Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4e63b6c451b543cd44c11fd0cb4c094c0b064853"
+        "snapshotId": "d8d0793ff71477d35f8087695338423b7c119254"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dc6070a259077b65a61117e94b400cab5d82707c"
+        "snapshotId": "947389b15733bf9a669dac644d1829d78c6479e8"
       },
       {
         "id": "hc-en-us-articles-360045715951-Hate",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f7911c9b8e81f46791e97f8098ef35bb38a10d55"
+        "snapshotId": "e1a8fbaab5b5af8c16e50fa884ec12bba4ee5a6b"
       },
       {
         "id": "hc-en-us-articles-360043504051-Spam",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6919856d2629abdd061f8981a4eae8d22f09cfd2"
+        "snapshotId": "c89ecc8b4155482afa97abe73dbab6bf491de896"
       },
       {
         "id": "hc-en-us-articles-360043066412-Disrupting-Communities",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "77e2c8e121718e05a119d35593bb5f63621b586a"
+        "snapshotId": "abe71d25327e293da57cf6b51d323c5a1252a0cb"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8e069a9b18d2f31a5e87525d64a2012e08fc6326"
+        "snapshotId": "3e83e1d736a3f67547c7683881a846e48ac56c40"
       },
       {
         "id": "hc-en-us-articles-17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors",
@@ -231,7 +231,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "025d1c68c308813398c7008cde075a1d2bdb8d6c"
+        "snapshotId": "6b9ac257a5f06c7d0b3e5f96fffccb1d56debd44"
       },
       {
         "id": "hc-en-us-articles-360043075032-Impersonation",
@@ -273,7 +273,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d88bd475f51d4b9626ebf51ebb5c3581bb8e87d4"
+        "snapshotId": "ccb5ca77485025f99d2b179d39ef0b2610e25a86"
       },
       {
         "id": "hc-en-us-articles-360043075712-External-Links-to-Firearm-or-Ammunition-Vendors",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c7600e33309314f809c4453263518896ff57b9e6"
+        "snapshotId": "0fbd6450b20ae1c7599ec73b5394709c67ef0212"
       },
       {
         "id": "hc-en-us-articles-360043504811-What-is-ban-evasion",
@@ -380,13 +380,6 @@
         "mimeType": "text/html",
         "snapshotId": "20e2f5a17da87657d117d2e71f7da81f90b4c4b1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043071072-Harassment'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043075712-External-Links-to-Firearm-or-Ammunition-Vendors'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043513691-External-Links-to-Vendors-of-Alcohol-Tobacco-or-Controlled-Substances'"
-      ]
-    }
+    ]
   }
 }
