@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-16T13:16:35.411Z",
+    "date": "2026-12-17T01:12:31.259Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -9,25 +9,25 @@
         "fetch": "https://www.tiktok.com/legal/page/eea/privacy-policy/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "06890f7d77467f93d14ff5cdc304913e2a5619da"
+        "snapshotId": null
       },
       {
         "id": "legal-page-global-privacy-policy-for-younger-users-en",
         "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en",
         "select": "#policy-card",
-        "mimeType": "text/html",
-        "snapshotId": "2cab426712d7406cef8d3492be13bc79bf1d5ac9"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "legal-page-global-tiktok-ad-network-privacy-policy-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tiktok-ad-network-privacy-policy/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "d3de62ee5e62aedfe523444df3dc524fd14cd505"
+        "snapshotId": "a6c411b4667491d67f6cdfff4f03fb3d7434c096"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"#policy-card\" has no match in the web page at 'https://www.tiktok.com/legal/page/eea/privacy-policy/en'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en'"
     ]
   }
 }
