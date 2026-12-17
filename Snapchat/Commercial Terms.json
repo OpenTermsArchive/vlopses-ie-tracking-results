@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-16T12:50:38.360Z",
+    "date": "2026-12-17T00:49:30.629Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,14 +9,14 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "03bcd56d5c2cf412a2e555b99f70691369e2e549"
+        "snapshotId": "b5988b6a5044f47a39f7b9ede3b1e6c64f6d0777"
       },
       {
         "id": "terms-snap-audience-match",
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "996074b155148748e6904c2c95d80f7a307c313b"
+        "snapshotId": "5669f1a23fc85f30fce694a7479ae4d5a660503d"
       },
       {
         "id": "terms-cst",
@@ -44,7 +44,7 @@
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a3447e5588bcf6c3360412568a6aebbdc05efb11"
+        "snapshotId": "ef30cc65ef9ed8cae3955edd866e12b6bf91386c"
       },
       {
         "id": "terms-business-services",
@@ -58,13 +58,12 @@
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a0af8194c10ba3624fe2606ae827aafef22d72a5"
+        "snapshotId": "0af44999922d919d9e9de8eaec01ac285e28ff87"
       }
     ],
     "reasons": [
       "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/catalog'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/local'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/catalog'"
     ]
   }
 }
