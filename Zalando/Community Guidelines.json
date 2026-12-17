@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T13:14:52.991Z",
+    "date": "2026-12-17T01:12:19.558Z",
     "serviceName": "Zalando",
     "sourceDocuments": [
       {
@@ -15,11 +15,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "64c50dc553f6bc2b55ae109b363989564966e8d9"
+        "snapshotId": "527fabe8dfaa6bfda9d937d3329a6a88042879b3"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"section[role=\\\"article\\\"]\"]\" has no match in the web page at 'https://www.zalando.ie/faq/community-guidelines.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
