@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T13:16:35.074Z",
+    "date": "2026-12-18T23:31:13.832Z",
     "serviceName": "AliExpress",
     "sourceDocuments": [
       {
@@ -28,13 +28,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "65017a0617356e941456c735a595c7ea6cf275b5"
+        "snapshotId": "cb7f5b7b91f34952a2c70dad98e3d9cf60a446c2"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://terms.alicdn.com/legal-agreement/terms/suit_bu1_b2b/suit_bu1_b2b201906251608_13446.html'"
-      ]
-    }
+    ]
   }
 }
