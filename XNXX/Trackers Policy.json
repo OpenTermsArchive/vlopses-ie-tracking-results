@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-14T13:11:45.461Z",
+    "date": "2026-12-18T13:17:02.822Z",
     "serviceName": "XNXX",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a131c3cb2fedd74cd2e65a7aa9a32cc88a824b19"
+        "snapshotId": "bc76aa8566bc2812bf11e9c773efbd0aeca5b8fe"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/legal/cookiepolicy'"
+      ]
+    }
   }
 }
