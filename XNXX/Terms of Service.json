@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-17T13:16:00.441Z",
+    "date": "2026-12-18T01:13:07.402Z",
     "serviceName": "XNXX",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4d436b795f3569d309db754781056e48bb09641"
+        "snapshotId": "f20fe7f9fb92397daf228e3c58d8004e73503398"
       },
       {
         "id": "legal-tos",
@@ -20,13 +20,8 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4d436b795f3569d309db754781056e48bb09641"
+        "snapshotId": "f20fe7f9fb92397daf228e3c58d8004e73503398"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.gold/legal/tos'"
-      ]
-    }
+    ]
   }
 }
