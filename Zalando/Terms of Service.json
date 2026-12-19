@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-19T01:22:46.011Z",
+    "date": "2026-12-19T13:15:37.866Z",
     "serviceName": "Zalando",
     "sourceDocuments": [
       {
@@ -11,13 +11,8 @@
           "#main-content"
         ],
         "mimeType": "text/html",
-        "snapshotId": "76ccee457f6dee867a042b083d5bb45eaa424896"
+        "snapshotId": "7be73b09a083b2ae58ff24b2ca689c4b836b97f0"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.zalando.ie/zalando-terms/'"
-      ]
-    }
+    ]
   }
 }
