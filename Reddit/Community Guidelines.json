@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-13T12:34:32.690Z",
+    "date": "2026-12-19T01:14:03.166Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "ae450f926a8a1506c288919b4eea7eb9ca67900a"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031206843156",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d4a09aa590fc8da1708ae513c2a7fd058d778a9"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -62,8 +62,8 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b787b0222d55456004456f48625256b8957a1578"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "14c8076ebdf19c44757cf73037c023a13e145ce0"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5ea4a4132fa4bb93b166f255c5358eb77d3ed9c5"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -126,8 +126,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "af752104192d0456df3e7e7bbbbc61f1ec99cf5d"
+        "snapshotId": "07c7a54af18728cad3da428334e0b8cb3b11a085"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031214413588'"
     ]
   }
 }
