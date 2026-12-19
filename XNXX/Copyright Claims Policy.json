@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-15T13:13:58.482Z",
+    "date": "2026-12-19T13:18:49.573Z",
     "serviceName": "XNXX",
     "sourceDocuments": [
       {
@@ -10,8 +10,8 @@
         "select": [
           "#main"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "b22e17d901a755609add52cb65de9fa5094eee42"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "content_removal",
@@ -20,7 +20,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f89cf7288006e2da11efc2d5db8e69eb886a0b72"
+        "snapshotId": "467794b11127be65e448bb472bc2f9cda3f5658a"
       },
       {
         "id": "content-fingerprint",
@@ -29,8 +29,11 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e70eed774c95917539a017de29ad0f6c98242e92"
+        "snapshotId": "5f4c93fb1ff0f77480ce1bd644bd0f88ca797253"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/legal/piracy'"
     ]
   }
 }
