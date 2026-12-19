@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T23:00:34.355Z",
+    "date": "2026-12-19T01:13:43.774Z",
     "serviceName": "ChatGPT",
     "sourceDocuments": [
       {
@@ -29,7 +29,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c05bf33fe483aead1b0e0c6174989db92d99d61c"
+        "snapshotId": "bec460868851fa2567f50ca01174a0d95d4fb07d"
       },
       {
         "id": "en-articles-8959649-eu-digital-services-act-dsa",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "addf09366412295f23a78153063012b624524090"
+        "snapshotId": "12d1921aedf647cbdae0c960ffbfac95d35e0984"
       },
       {
         "id": "en-articles-10245791-reporting-content-in-chatgpt-and-openai-platforms",
@@ -55,8 +55,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8eb0c86f316fa339fe126d0cf294454563ecb74f"
+        "snapshotId": "7959c29c694e9d8d4361ca26d2c91bc8566b8de4"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://help.openai.com/en/articles/10245791-reporting-content-in-chatgpt-and-openai-platforms'"
+      ]
+    }
   }
 }
