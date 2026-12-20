@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-19T13:18:11.751Z",
+    "date": "2026-12-20T00:41:10.669Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "990eab20afcfa1a9afcb4a7bb0a743c4d14a29fd"
+        "snapshotId": "720f8d301f10b60a2702a8aa9df30460ebfe2991"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "69b58c91c8269f011fe472c483010f5b28ed50df"
+        "snapshotId": "0a6a57538f429092a1e22331cb73e080dbcb684a"
       },
       {
         "id": "hc-en-us-articles-360045715951-Hate",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "55e6666f19078181118fb422f9b5d497db7cb8c2"
+        "snapshotId": "298b84f0b0b1ad13efe365b522dcb54790d3d9d6"
       },
       {
         "id": "hc-en-us-articles-360043066412-Disrupting-Communities",
@@ -126,7 +126,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "795268a9930f2fc26187b4901e38db39aaeb04e2"
+        "snapshotId": "6dbd8b749753a3b2eb1ea494497c64e423a99288"
       },
       {
         "id": "hc-en-us-articles-360043066452-Is-posting-someone-s-private-or-personal-information-okay",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6448cfc9dd3abed2dfdcc48d569d561a8ff8cff1"
+        "snapshotId": "80dc78576fd232735d475c7435aac442c7b3fc57"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "497b6851ab9f2c539ab40377b9d49bbbadd0dad1"
+        "snapshotId": "ad73568c98dc8ad21babe560735df0723238600a"
       },
       {
         "id": "hc-en-us-articles-17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bf26b467140554611950fed28e38f1a02dab5468"
+        "snapshotId": "84d2a181e6fe7d80f5f4a4023db01e8ad9382657"
       },
       {
         "id": "hc-en-us-articles-41180423371156-Manipulated-Content-and-Misleading-Behavior",
@@ -294,7 +294,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "57c40c8f752c974863f1a0e95569e2f1f35a5784"
+        "snapshotId": "d95213d825aa169d5eb9f5f8772ae8759be38fb6"
       },
       {
         "id": "hc-en-us-articles-360043513691-External-Links-to-Vendors-of-Alcohol-Tobacco-or-Controlled-Substances",
@@ -315,7 +315,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e2321414324fd01884c4aeb43d4dbc3179766c57"
+        "snapshotId": "c3fb0a33536131dd9efa29917badcd43942ba913"
       },
       {
         "id": "hc-en-us-articles-360043512931-Don-t-break-the-site",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "943f6426ae9e5c88cf06e6736e52b49da51b1ec9"
+        "snapshotId": "20f77e61b4796e19e972d53816480e8d81b47c37"
       },
       {
         "id": "hc-en-us-articles-360043504811-What-is-ban-evasion",
@@ -380,11 +380,6 @@
         "mimeType": "text/html",
         "snapshotId": "304ac5f4dc669f0d268c74b2fba4a54df3d561bc"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors'"
-      ]
-    }
+    ]
   }
 }
