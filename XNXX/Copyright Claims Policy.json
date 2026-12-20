@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-20T01:14:49.321Z",
+    "date": "2026-12-20T13:13:39.066Z",
     "serviceName": "XNXX",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "66aba7ea462f9de6a6eb2d7c091bc6b84a2240c3"
+        "snapshotId": "71d48f01d7d3f98e94ef5aca5d20f8b3d24199b9"
       },
       {
         "id": "content_removal",
@@ -20,7 +20,7 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "43e6784f585f8e1c8c6842fd29da80f80d4aa391"
+        "snapshotId": "3695e385bdadf01b26d7ff41f0686696ace44cf8"
       },
       {
         "id": "content-fingerprint",
@@ -29,15 +29,8 @@
           "#main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "01e15386e436234c019c7105941feb812ec273b2"
+        "snapshotId": "3be0b0642a2b2b4d714597c44ebd34d771770f82"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/legal/piracy'",
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/content_removal'",
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://info.xnxx.com/content/fingerprint'"
-      ]
-    }
+    ]
   }
 }
