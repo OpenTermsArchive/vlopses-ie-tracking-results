@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T12:43:27.415Z",
+    "date": "2026-12-21T01:14:10.855Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1f88bb1d26c96f0096652f45808f19fc98dc96f0"
+        "snapshotId": "d0a1d8ded65aae132ebd3cc3439d9a3b7bda6fed"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9f8cec128791c6aa5d664a74517d90b0eddcf1ba"
+        "snapshotId": "9b4d6e8149e67ffbbcbe121ec59013aebd5ae0fe"
       },
       {
         "id": "hc-en-us-articles-23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users",
@@ -44,8 +44,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "df6bb4c257568ba19ac18d2c9f73204b4dc9db19"
+        "snapshotId": "3475ab8b00754af92419e60b69875791aa446f0f"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23595536875796-Digital-Services-Act-DSA-Information-for-EU-users'"
+      ]
+    }
   }
 }
