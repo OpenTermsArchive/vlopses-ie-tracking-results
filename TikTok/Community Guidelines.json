@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-17T00:55:27.517Z",
+    "date": "2026-12-21T13:17:08.198Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a4ab129e9c8d8ad3e26cb6acd0e6459107807e77"
+        "snapshotId": "cbeebfa852802b63fc9de38ed17194ffdd09a2a4"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1b45c662ac33c76a85d751595910ac91ee93ecba"
+        "snapshotId": "4ca26426b902892665e360bb1414b7bb8663c1ba"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -172,6 +172,11 @@
         "mimeType": "text/html",
         "snapshotId": "77e52449ed256c4ed5551497a3e2acdac731e80e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity/?cgversion=2025H2update'"
+      ]
+    }
   }
 }
