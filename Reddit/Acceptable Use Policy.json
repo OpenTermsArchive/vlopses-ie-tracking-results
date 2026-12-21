@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-20T13:19:08.543Z",
+    "date": "2026-12-21T12:40:55.039Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c61e855bc0285462c5c4d6a6477f7069b04a7d40"
+        "snapshotId": "1174526c9faecff2849aa59187da76e3fae0255f"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6565b982a9078f87933bf138be11724688745e5d"
+        "snapshotId": "ad5b7fb13a10d904e4eb4e9e2199c11ea039bdb8"
       },
       {
         "id": "hc-en-us-articles-360043504051-Spam",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d74892c21abcd4cdfa254f3cbc9e18b397ceb44b"
+        "snapshotId": "a621bac1a08605cce631689160499e7c5aef6f52"
       },
       {
         "id": "hc-en-us-articles-360043066412-Disrupting-Communities",
@@ -126,7 +126,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fc6f3df65994d22a8b9e5c614d74f779d4970b7d"
+        "snapshotId": "da1b056fb27e2a69d5ad4022af11323333bc292a"
       },
       {
         "id": "hc-en-us-articles-360043066452-Is-posting-someone-s-private-or-personal-information-okay",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fd803ba1f36e1928b1e53e3dcb5660b91473b5c3"
+        "snapshotId": "b27dfb0b936ea74afd1dc526f9a176b62fcafabc"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -168,7 +168,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4f1d73aa1dd56f4f0abe7d9b4d8bd7746b5c7221"
+        "snapshotId": "7a9431073daae0b89cc1a944cd9b16d5294abb70"
       },
       {
         "id": "hc-en-us-articles-360043075352-Do-not-share-sexual-or-suggestive-content-involving-minors-or-engage-in-any-predatory-or-inappropriate-behavior-with-minors",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ad73568c98dc8ad21babe560735df0723238600a"
+        "snapshotId": "ca28549396e1a6422c98aeb5895f77ec6cd1be64"
       },
       {
         "id": "hc-en-us-articles-17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4199e1a05105fa8a76f224ef35791664b0aec551"
+        "snapshotId": "856c1c8149e7835eda941e7c434f370379c4a740"
       },
       {
         "id": "hc-en-us-articles-41180423371156-Manipulated-Content-and-Misleading-Behavior",
@@ -231,7 +231,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "412be7acf4a5187ce9195a1936f9474b90cd0b1c"
+        "snapshotId": "2a65d10d6498a7cdf63313945a3a8615b710afa7"
       },
       {
         "id": "hc-en-us-articles-360043075032-Impersonation",
@@ -252,7 +252,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d1683dda711b4e3df95f8a4df33d566d6e83feb4"
+        "snapshotId": "aa0eb3e5bd5805e9cfe8e70df2c2868858a0ab7a"
       },
       {
         "id": "hc-en-us-articles-360043513471-Illegal-or-Prohibited-Transactions",
@@ -273,7 +273,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b979ed0d5acae0714b459cc702a9bfb77216db63"
+        "snapshotId": "a721ee1a7305131551ea0c3c4473dfc344dee4df"
       },
       {
         "id": "hc-en-us-articles-360043075712-External-Links-to-Firearm-or-Ammunition-Vendors",
@@ -294,7 +294,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f5e1fdac074d3548d214ffac42fecbbcc708f7e5"
+        "snapshotId": "810f7568c33920ecdf67adbca66439e0d75d7c8c"
       },
       {
         "id": "hc-en-us-articles-360043513691-External-Links-to-Vendors-of-Alcohol-Tobacco-or-Controlled-Substances",
@@ -315,7 +315,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "740690e75658075e0603d06ec56f926da7288098"
+        "snapshotId": "0fb95b822a699dd054f2126a1ceebc335f9f65f5"
       },
       {
         "id": "hc-en-us-articles-360043512931-Don-t-break-the-site",
@@ -357,7 +357,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4fff7719afb6eaee8858711baf4f794fabd845da"
+        "snapshotId": "79b0f446cd6d6538f50118c0a143f3dc59ef07b5"
       },
       {
         "id": "hc-en-us-articles-360043069012-Quarantined-Communities",
@@ -378,14 +378,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "304ac5f4dc669f0d268c74b2fba4a54df3d561bc"
+        "snapshotId": "1e74b4b02e171e9cd63b4beb2bfe672731d23c28"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043075352-Do-not-share-sexual-or-suggestive-content-involving-minors-or-engage-in-any-predatory-or-inappropriate-behavior-with-minors'"
-      ]
-    }
+    ]
   }
 }
