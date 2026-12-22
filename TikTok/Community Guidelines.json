@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-21T13:17:08.198Z",
+    "date": "2026-12-22T00:53:38.085Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "18f4a411c6207b13d6a0936a396b91f6b039df46"
+        "snapshotId": "9158539c6c0236a35da6b1cbaff2797ce7eca083"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0a58a500371bb8b73c573cbd878e8b41c40661ed"
+        "snapshotId": "bace5dfed6b19c0826c32ec11071a0563150e34f"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3418b8cb88679cc8d8c195f831eeb8757ccfa27a"
+        "snapshotId": "b89a1c58c979fb076917d4963194a131d03d7133"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8d294ae130f1b0c4eef26d08cdaf0d3b6568dc9d"
+        "snapshotId": "9af97985483f5c5d13c23e703a616635e05e3c37"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cbeebfa852802b63fc9de38ed17194ffdd09a2a4"
+        "snapshotId": "2984d9be0ef24472eafcd75b7e283fe9ebb2ab46"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4ca26426b902892665e360bb1414b7bb8663c1ba"
+        "snapshotId": "77e566f835e6d5f1ea957e75436af1b031e488f8"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fc6c9ba09dba3f8d9985cdc38270c3452adf45da"
+        "snapshotId": "9f380ee7aa97d20a31189de535a5c18b0012c23c"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "08ca5c6676f1a45958d7df9066e8d3865b7dc98f"
+        "snapshotId": "f3589908c3911e3db4f04827ffca0d11b8853115"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c89a8e49705473427a6caa41a6998cf5e8b64565"
+        "snapshotId": "c13a98e7fd06d2df698dca75e919e7f0cd593d52"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5dc22c7c521abb7ccbbe63022c44a86315566f43"
+        "snapshotId": "e47f9ac42d1cf3e61a557b9f714eaa16c44d99bb"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f76090b866b78c3e41d30407b0ff43577af07a79"
+        "snapshotId": "74f2fa69ec893ca041ef3fc1dd894d410d183717"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,13 +170,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "77e52449ed256c4ed5551497a3e2acdac731e80e"
+        "snapshotId": "f24658b73cebd3d38391248c9ffab0db37c22ba4"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
