@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-17T01:12:19.558Z",
+    "date": "2026-12-24T13:21:32.398Z",
     "serviceName": "Zalando",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "527fabe8dfaa6bfda9d937d3329a6a88042879b3"
+        "snapshotId": "a280ded45f539d526739ce24c8568da1958a5f06"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://www.zalando.ie/faq/community-guidelines.html'"
+      ]
+    }
   }
 }
