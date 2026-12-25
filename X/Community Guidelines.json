@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-25T01:16:30.793Z",
+    "date": "2026-12-25T13:10:16.578Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -29,7 +29,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "063df1d9450cab99b7f7d933a272c233bb68b55b"
+        "snapshotId": "0b18d9151790c450d47a395f545b1ac6335d4152"
       },
       {
         "id": "en-rules-and-policies-child-safety",
@@ -65,7 +65,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4748dd511b67609ca9c8bfd02647a9763b994aff"
+        "snapshotId": "aa2265eef6f489846acb4eb21d98a284c0c8cfb0"
       },
       {
         "id": "en-rules-and-policies-glorifying-self-harm",
@@ -92,7 +92,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "95d157f3abfd8afdde0c9fc183b92b4dbf5c0828"
+        "snapshotId": "18c85541d9c50a84dcb9f03a4410f90fe8bbdf83"
       },
       {
         "id": "en-rules-and-policies-personal-information",
@@ -110,7 +110,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "701a1bd03a6ae15dcc4b5af0975616e8feac113d"
+        "snapshotId": "fb7ff351dedbc12ccfe6bc3e6a84ab074c6df1af"
       },
       {
         "id": "en-rules-and-policies-platform-manipulation",
@@ -173,7 +173,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d2de539a8922d347162123e63d855070fb26e38c"
+        "snapshotId": "e76ff09f679bf9e7d5be246c6a4e187217063e7e"
       },
       {
         "id": "en-rules-and-policies-financial-scam",
@@ -182,7 +182,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b3ec76ca2fd0db0677d68d4320582157abc75613"
+        "snapshotId": "c3e185258552333894ff0690eba7a911dcf99f2a"
       },
       {
         "id": "en-rules-and-policies-abusive-profile",
@@ -209,7 +209,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0d7af1e7c931c3af824b46aff3da9d62c00be804"
+        "snapshotId": "7966167656a4694cf6639c17545a15e18c607420"
       },
       {
         "id": "en-rules-and-policies-public-interest",
@@ -227,7 +227,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c25fecd6e25376339faae4d1e805456d574b7854"
+        "snapshotId": "117d12478c2622504371151a86ba7d7a0c2c2dad"
       },
       {
         "id": "en-rules-and-policies-x-reach-limited",
@@ -272,7 +272,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b2b63f9610df8d6ae28fc03bdc0ce601ab04d66c"
+        "snapshotId": "576dc40ba68adf284d1d7242289d76f0d8ea2db3"
       },
       {
         "id": "en-rules-and-policies-media-literacy-plan",
@@ -299,13 +299,8 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a3d5ab67c44420ac50d12ff0d5f42ec23d56975a"
+        "snapshotId": "3356175b288d4516a65680d4520531846063e563"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-username-squatting'"
-      ]
-    }
+    ]
   }
 }
