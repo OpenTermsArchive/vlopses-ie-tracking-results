@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-24T12:32:35.419Z",
+    "date": "2026-12-26T13:17:36.378Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -96,7 +96,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d75405e1a873d25646f12c2ff6e1a37b1b8f370d"
+        "snapshotId": "10197221ab7c2edd4bb7eb5b17cb651e724fb129"
       },
       {
         "id": "hc-en-us-articles-26410290525844-Public-Content-Policy",
@@ -118,8 +118,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e15a91c6754fd4ce5c13f1b17fecdfffe268b380"
+        "snapshotId": "ec9d14d134638261da008e28b1003ce4a0cb6843"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy'"
+      ]
+    }
   }
 }
