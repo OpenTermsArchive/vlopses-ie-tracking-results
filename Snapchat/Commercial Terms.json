@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-27T00:46:31.022Z",
+    "date": "2026-12-27T12:52:29.595Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,14 +16,14 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "aaac022d0903d2a5666f4da660bcdabe9600f92b"
+        "snapshotId": "effa2d722f9476280fe2d5f3a362adce2cff8247"
       },
       {
         "id": "terms-cst",
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "677282deb7266dbe33f214ca32b781d1e210c2f9"
+        "snapshotId": "8d2f9352f11fdc417412f04e72e9fb844e0751a3"
       },
       {
         "id": "terms-catalog",
@@ -37,21 +37,21 @@
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "bc5787dd8820a5f52017f1ff53ba83dbba9e84e0"
+        "snapshotId": "cb1fadfeecf11b9fe6b754f010800ae1ecfb100a"
       },
       {
         "id": "terms-local",
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "d8ff785b8127d004b6b9bb0c6e2e3a17b7a74c91"
+        "snapshotId": "cc48332790f29e79ae7d4d90435c158205ba328b"
       },
       {
         "id": "terms-business-services",
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "7beaff1c5d8e56ed1c95af5f3259c9d4ce79f78d"
+        "snapshotId": "92b7758ffe1d52092d006629c9f91ce11d6e7078"
       },
       {
         "id": "terms-payment",
@@ -60,6 +60,9 @@
         "mimeType": "text/html",
         "snapshotId": "70387772a365afc2cd3126f184d42bf0c9f65bb4"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-audience-match'"
     ]
   }
 }
