@@ -1,22 +1,22 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-28T01:10:29.003Z",
+    "date": "2026-12-28T12:58:49.508Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
         "id": "legal-page-global-tik-tok-developer-terms-of-service-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en",
         "select": "#policy-card",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4d5cd41ca5cd4b389fc8d50dff179ca0b0765fea"
       },
       {
         "id": "legal-page-global-tiktok-data-sharing-agreement-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tiktok-data-sharing-agreement/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "a7cc438c74d9bbc019f08b2dec1078c0f0b32cf2"
+        "snapshotId": "765920aa1031fc7161be645c7ae167a20cb57e3a"
       },
       {
         "id": "doc-content-sharing-guidelines",
@@ -25,11 +25,11 @@
           "[data-e2e='TechDoc']"
         ],
         "mimeType": "text/html",
-        "snapshotId": "01aef8b6ae14a23bbf21e30ab55c62cc3e246ab4"
+        "snapshotId": "2d8924e4c1799b89950f0aa878febc13e9f90b03"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en'"
+      "[extraction] Extract failed: The provided selector \"[\"[data-e2e='TechDoc']\"]\" has no match in the web page at 'https://developers.tiktok.com/doc/content-sharing-guidelines'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
