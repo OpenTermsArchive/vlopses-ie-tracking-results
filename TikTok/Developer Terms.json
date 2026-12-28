@@ -1,22 +1,22 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-09-29T23:35:38.330Z",
+    "date": "2026-12-28T01:10:29.003Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
         "id": "legal-page-global-tik-tok-developer-terms-of-service-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en",
         "select": "#policy-card",
-        "mimeType": "text/html",
-        "snapshotId": "cabdeb8e54e08d76f08a36ecb002f7de566ec941"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "legal-page-global-tiktok-data-sharing-agreement-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tiktok-data-sharing-agreement/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "14c8105d471408be132c520c0c2272ea521124d0"
+        "snapshotId": "a7cc438c74d9bbc019f08b2dec1078c0f0b32cf2"
       },
       {
         "id": "doc-content-sharing-guidelines",
@@ -25,11 +25,11 @@
           "[data-e2e='TechDoc']"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5b643be194ae2bae1db459bfd18fcc31d288c18a"
+        "snapshotId": "01aef8b6ae14a23bbf21e30ab55c62cc3e246ab4"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"[data-e2e='TechDoc']\"]\" has no match in the web page at 'https://developers.tiktok.com/doc/content-sharing-guidelines'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en'"
     ]
   }
 }
