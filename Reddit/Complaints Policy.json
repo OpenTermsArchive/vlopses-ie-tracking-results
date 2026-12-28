@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-28T01:09:14.676Z",
+    "date": "2026-12-28T12:44:06.557Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d18636a2a02559f0c96ee6e92e81210321bd364e"
+        "snapshotId": "eaa751336a1d8fb9e9304825a9bb50619ce8c40a"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -43,12 +43,9 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "b09d92473e14e8679dd822bc4388b140ce3931ca"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users'"
     ]
   }
 }
