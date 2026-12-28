@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-27T00:40:21.064Z",
+    "date": "2026-12-28T01:09:14.676Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c3680784190039c0b7233b684daf9873b51776c4"
+        "snapshotId": "d18636a2a02559f0c96ee6e92e81210321bd364e"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9dedca7c41ff49efa1e86662a0ac053989223d27"
+        "snapshotId": "1e0a0f23d601ececbf884038fb55f6b840eb110b"
       },
       {
         "id": "hc-en-us-articles-23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users",
@@ -43,9 +43,12 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "7ffdc20b3fbc6ca8c19f2ba2d31b965fee50d7da"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users'"
     ]
   }
 }
