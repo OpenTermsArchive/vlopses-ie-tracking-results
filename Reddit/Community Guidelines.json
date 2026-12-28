@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-28T01:08:13.117Z",
+    "date": "2026-12-28T12:33:59.600Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "3c55b94e8f05c99136791d5bf3aa2201a30e4046"
       },
       {
         "id": "hc-en-us-articles-27031206843156",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "7cfaa700fbe7cb71744331c1e49065d6dd59eaa5"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "72dd28c45f5e8202550f46f6eb7e9c14a9024c3f"
+        "snapshotId": "9fb4983df4ff164bac4a6c919a415a751f5050ce"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "5d7d20aa6c7b8d9c6191b1ed6e94a2cd56d18ef7"
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -125,12 +125,9 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8e3f4c71add4e556af7a7fe7b1036f68654d5825"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031261124884'"
     ]
   }
 }
