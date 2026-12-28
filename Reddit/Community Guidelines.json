@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-25T00:30:10.492Z",
+    "date": "2026-12-28T01:08:13.117Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "3c55b94e8f05c99136791d5bf3aa2201a30e4046"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031206843156",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "37c2f6a81d00956204ad29d9b2bd538963e0eb35"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "990e472076b2f67d2607530b272733d717b3883a"
+        "snapshotId": "72dd28c45f5e8202550f46f6eb7e9c14a9024c3f"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b559e773987377763c4a781acd598667f47be39e"
+        "snapshotId": "abcc475a0f9d86ab4e75ddb6887e1f63f82a29a6"
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d18f4453825f84c11397a78927ce4f3c9c197d3"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -125,9 +125,12 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "691dda31c8e407aff782bd1429aea58ab08c28d3"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031261124884'"
     ]
   }
 }
