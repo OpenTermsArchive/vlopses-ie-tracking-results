@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-29T01:09:48.969Z",
+    "date": "2026-12-29T12:34:50.033Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "805bc1f3cbd875087e518cdb49821b4944b48953"
+        "snapshotId": "18a09ff65864adb7c95ed2ac60b8243f554861e9"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9fb4983df4ff164bac4a6c919a415a751f5050ce"
+        "snapshotId": "967d19564720032346550d2fee6319320bad9d86"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "abcc475a0f9d86ab4e75ddb6887e1f63f82a29a6"
+        "snapshotId": "9c78ceff6d9cd1a027726f4e5bc25e2a85451590"
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -128,11 +128,6 @@
         "mimeType": "text/html",
         "snapshotId": "bedaf1172b29fa5c58957c4751e795f77f3d1005"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031214413588'"
-      ]
-    }
+    ]
   }
 }
