@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-29T01:11:00.112Z",
+    "date": "2026-12-29T12:44:55.769Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -18,11 +18,6 @@
         "mimeType": "text/html",
         "snapshotId": "b8da47347af53fbf550a663cb20a6dc0f6d02ec3"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/22755369815700-Running-promotions-on-Reddit'"
-      ]
-    }
+    ]
   }
 }
