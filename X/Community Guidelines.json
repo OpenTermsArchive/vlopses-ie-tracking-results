@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-28T13:26:11.617Z",
+    "date": "2026-12-29T01:06:10.127Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "01f155e20a060ce1c5955c815a2e3947e4a19270"
+        "snapshotId": "1c3f2ac655504b7d0a61df2ba4ff2e42b2f015c5"
       },
       {
         "id": "en-rules-and-policies-violent-content",
@@ -38,7 +38,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "43ea5c3dac573d35087ba3b2ed850eba3dd5e4f8"
+        "snapshotId": "62099376a0cb1b0f92dd45c74246260ba78a824a"
       },
       {
         "id": "en-rules-and-policies-abusive-behavior",
@@ -65,7 +65,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c9e8765f62b24d35060ec48dd1601892bc2ccc3c"
+        "snapshotId": "23127d65319a3b833e2b18d78eb3170211de8efc"
       },
       {
         "id": "en-rules-and-policies-glorifying-self-harm",
@@ -101,7 +101,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a39ba40b9f33193a2a9799ec93f9beda6fbd9102"
+        "snapshotId": "f22e5a8d26070ff91aa1d07fbaf7cebd43d45e05"
       },
       {
         "id": "en-rules-and-policies-intimate-media",
@@ -110,7 +110,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b36252feaaf417c681c552772a55f7d738b629dd"
+        "snapshotId": "f31da12b1d33787c4ce917a696c2161b6a26edd9"
       },
       {
         "id": "en-rules-and-policies-platform-manipulation",
@@ -128,7 +128,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a2d81f6a02505342f2c1a6210dcdf8b016f14f20"
+        "snapshotId": "bb62d04073aac1c462d5a8f5f003912633d0935f"
       },
       {
         "id": "en-rules-and-policies-twitter-impersonation-and-deceptive-identities-policy",
@@ -182,7 +182,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "067b4931d69b2a25c7dd02dfaad910b458563285"
+        "snapshotId": "c7070d5b3c028969d9ff8162b52941884d2be99f"
       },
       {
         "id": "en-rules-and-policies-abusive-profile",
@@ -209,7 +209,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5402348586264168a3edbe84ecedbb6fcaacf649"
+        "snapshotId": "592ed9c80d8a9591ade2c3ef9df131603118cc23"
       },
       {
         "id": "en-rules-and-policies-public-interest",
@@ -227,7 +227,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6dce760165f4b20df11cd1c1c60e4d48c4ba8ded"
+        "snapshotId": "adddea604a97f91536df71db756a6dd38928c9c8"
       },
       {
         "id": "en-rules-and-policies-x-reach-limited",
@@ -301,12 +301,6 @@
         "mimeType": "text/html",
         "snapshotId": "5ab57bc629c1de1918a0950b461e10f5b72e9e31"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/perpetrators-of-violent-attacks'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/intimate-media'"
-      ]
-    }
+    ]
   }
 }
