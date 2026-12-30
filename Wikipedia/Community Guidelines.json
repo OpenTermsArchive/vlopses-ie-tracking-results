@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:36.927Z",
+    "date": "2026-12-30T13:17:26.419Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
           "#catlinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d51fdac158996ec3c748c9614b9380e0395189f9"
+        "snapshotId": "e639f59de9b68f7bb0147b236d3988d33321d044"
       },
       {
         "id": "wiki-Code_of_Conduct",
@@ -32,8 +32,14 @@
           "#catlinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "f11aa9955d25e4ad166f413355b4534ddc0df006"
+        "snapshotId": "92addd4c7958c7130da379cfa0f58e27fd7f555e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Universal_Code_of_Conduct'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://www.mediawiki.org/wiki/Code_of_Conduct'"
+      ]
+    }
   }
 }
