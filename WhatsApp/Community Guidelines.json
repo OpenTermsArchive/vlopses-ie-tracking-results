@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T01:10:40.953Z",
+    "date": "2026-12-30T13:01:28.138Z",
     "serviceName": "WhatsApp",
     "sourceDocuments": [
       {
@@ -12,13 +12,8 @@
           "[href='#top-of-page']"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c93d7d8c83ae6344846e979b467076d5a48ab568"
+        "snapshotId": "4d33d10e459bf94652e3c179cecae5d4c94cd476"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://www.whatsapp.com/legal/channels-guidelines'"
-      ]
-    }
+    ]
   }
 }
