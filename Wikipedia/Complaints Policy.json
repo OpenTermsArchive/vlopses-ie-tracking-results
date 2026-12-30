@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:40.140Z",
+    "date": "2026-12-30T13:17:30.351Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
           "#catlinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "5721f8c998754416c4cef2412b086d300d6d7c9b"
+        "snapshotId": "d1bb3f82a2b230f5f8e8cdc80c6e73c37d795dcd"
       },
       {
         "id": "wiki-WMF_Global_Ban_Policy",
@@ -32,7 +32,7 @@
           "#catlinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "51bf7630ee1e0b56e63cfdb64d0d3be0f800e9f2"
+        "snapshotId": "e60ef072f9f3c5b98b8f615c60340987af567090"
       },
       {
         "id": "wiki-Policy_Wikimedia_Foundation_Office_Actions_Policy",
@@ -48,8 +48,15 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "cbceb650e987686d0dc30aadbd391ec771b36b1a"
+        "snapshotId": "5edfa6c6b16a646f4903d47bbade2c2b75b890f4"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Universal_Code_of_Conduct/Enforcement_guidelines'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://meta.wikimedia.org/wiki/WMF_Global_Ban_Policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Office_Actions_Policy'"
+      ]
+    }
   }
 }
