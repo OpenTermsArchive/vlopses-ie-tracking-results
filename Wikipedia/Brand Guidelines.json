@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:47.720Z",
+    "date": "2026-12-30T13:17:39.595Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -18,8 +18,13 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "89de7bbe6a9102e83fa42763b2f8825811d6f2cc"
+        "snapshotId": "5472a1ea4137a455be8aa2013db950805c2bd56a"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Trademark_Policy'"
+      ]
+    }
   }
 }
