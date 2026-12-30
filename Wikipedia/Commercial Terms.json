@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T23:39:44.539Z",
+    "date": "2026-12-30T13:17:35.789Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -18,8 +18,13 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c4e0453d60f41f56bab07d7acdf54fd8702bafcd"
+        "snapshotId": "5dee21546c95e4688fa75582269a0d0cb30363f5"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Commercial_Sales_and_Contracts_Policy'"
+      ]
+    }
   }
 }
