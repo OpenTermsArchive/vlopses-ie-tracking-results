@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-27T00:29:17.862Z",
+    "date": "2026-12-30T13:15:16.333Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -96,7 +96,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4b3fce3aa422134efb249b83bdd779a4a0ff3cc4"
+        "snapshotId": "68e9a7c327db7bb9d65f231ac094d66ef9cc7759"
       },
       {
         "id": "hc-en-us-articles-26410290525844-Public-Content-Policy",
@@ -118,8 +118,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "47ee1de9108e820f3c25cdf91ba05a04cffa6142"
+        "snapshotId": "fb6b01bd157379f97dbba2219f78dc7b767e3c7e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/26410290525844-Public-Content-Policy'"
+      ]
+    }
   }
 }
