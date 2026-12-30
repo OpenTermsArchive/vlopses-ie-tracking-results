@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-18T01:08:31.123Z",
+    "date": "2026-12-30T13:17:19.257Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -19,7 +19,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3b686e43a583b99a40ff15374c92b4a4a7901a7e"
+        "snapshotId": "82b3423017ffab43a63da8fb66c6dc40c2612850"
       },
       {
         "id": "wiki-Policy_Cookie_statement",
@@ -35,7 +35,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4e95149978bb92dba91f1e6ef33b8f082234a1b8"
+        "snapshotId": "2c2a95ab3e3cb12d90f0d04778e1aa7556a32931"
       },
       {
         "id": "wiki-Policy_Wikimedia_Foundation_Access_to_Nonpublic_Personal_Data_Policy",
@@ -51,7 +51,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d29c95d04d2b14f98e012534591f320c72079e4a"
+        "snapshotId": "fd57faa28747966181ec0ec9c74e9ce17f6d54bd"
       },
       {
         "id": "wiki-Policy_Wikimedia_Foundation_Access_to_Nonpublic_Personal_Data_Policy-Underage_exemptions",
@@ -67,7 +67,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d07841ef9730064c2f8a249fce57789158b9e94d"
+        "snapshotId": "f366d87cd5c11188f0a12b945bac225044f0c07e"
       },
       {
         "id": "wiki-Policy_Wikimedia_Access_to_Temporary_Account_IP_Addresses_Policy",
@@ -83,7 +83,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "509fc2640718a197e7b8ef2fbbb6b4fd6a7e5558"
+        "snapshotId": "896c6e70b268c478603db89abb329901cdd42226"
       },
       {
         "id": "wiki-Legal_Data_Collection_Guidelines",
@@ -99,7 +99,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8f55d5bc9aa2876a2d9644b5f318d034b009c63e"
+        "snapshotId": "87d0c7fd678e45dacfe17efbb9c939ac8e7834fd"
       },
       {
         "id": "wiki-Legal_Data_publication_guidelines",
@@ -115,7 +115,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1c38a21d6a7229cefbabd877938d94ffbf11993c"
+        "snapshotId": "3251f36324fb2e6ee5f66be8e4897fedeb29b7e7"
       },
       {
         "id": "wiki-Legal_Wikimedia_Foundation_Data_Retention_Guidelines",
@@ -131,7 +131,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "099f882002a3a6d8bfe56781407ecb3f6c353ffd"
+        "snapshotId": "d52bdc4a57be5e05a61cb1e4ca6b756b99c22534"
       },
       {
         "id": "wiki-Policy_Donor_privacy_policy",
@@ -147,7 +147,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "fe784d946919e880d86e752809e259d05b216cda"
+        "snapshotId": "25e31e5b71048b14247db942dc6e52e06f2bfe1b"
       },
       {
         "id": "wiki-Legal_Wikimedia_IP_Information_Tool_Policy",
@@ -163,7 +163,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "28b1949f84260ba5b9545e255a30f7babb149b7f"
+        "snapshotId": "01bfd8ba64a85c41f335460fece9dc4658506a52"
       },
       {
         "id": "wiki-Policy_Privacy_policy",
@@ -179,8 +179,23 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "22b5a3716c3cbd2aca90a7bf771a2fccfb5faba3"
+        "snapshotId": "8a33ffb4b656e25bdc2b7970ffc5845a2850ec53"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Privacy_policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Cookie_statement'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Access_to_Nonpublic_Personal_Data_Policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Access_to_Nonpublic_Personal_Data_Policy/Underage_exemptions'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Access_to_Temporary_Account_IP_Addresses_Policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Legal:Data_Collection_Guidelines'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Legal:Data_publication_guidelines'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Legal:Wikimedia_Foundation_Data_Retention_Guidelines'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Donor_privacy_policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Legal:Wikimedia_IP_Information_Tool_Policy'",
+        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Privacy_policy'"
+      ]
+    }
   }
 }
