@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:17:34.787Z",
+    "date": "2026-12-31T01:04:12.506Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a73e493256a3de5098d90b8c9662a25b788b5f4f"
+        "snapshotId": "f5eab24d9c566e7a0f788345ac1b25a6af7ca44c"
       },
       {
         "id": "wiki-Legal_Wikimedia_Foundation_Terrorist_and_Violent_Extremist_Content_Procedures_and_Guidelines",
@@ -34,14 +34,8 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4f765e65c548b2655a5664389918060a2f39c00f"
+        "snapshotId": "d51f741c54fbfd94fdbd51a514939f503c97d6b1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Combating_Online_Child_Exploitation_Policy'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Legal:Wikimedia_Foundation_Terrorist_and_Violent_Extremist_Content_Procedures_and_Guidelines'"
-      ]
-    }
+    ]
   }
 }
