@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:17:36.820Z",
+    "date": "2026-12-31T01:04:14.196Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -18,13 +18,8 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d118fee3d4edcd024953fcebcd1ffeaf91ad0aa3"
+        "snapshotId": "b0b189a152a69885636085a5c263ebf2cd89991f"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Human_Rights_Policy'"
-      ]
-    }
+    ]
   }
 }
