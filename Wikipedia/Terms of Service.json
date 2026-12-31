@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:17:24.856Z",
+    "date": "2026-12-31T01:04:03.875Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
           "#toc"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9792c76ca0a6cdda4a87bedfeeab870bc4fbd369"
+        "snapshotId": "c62ad7093208edfae7fe1604838fdde2d7d735bd"
       },
       {
         "id": "wiki-Policy_Wikimedia_Foundation_Donor_SMS_Supplementary_Terms",
@@ -32,7 +32,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "615756c6238d78506ef14a88d145af826a45c1f8"
+        "snapshotId": "9ffa898fc290104ebc0c19cc7beebeabccbf1130"
       },
       {
         "id": "wiki-Policy_Wikimedia_General_Disclaimer",
@@ -48,7 +48,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e7c0426198630b00183f89e5a74c97a869ff5d2b"
+        "snapshotId": "8514172014f8f75046783ed9eae1c30562f44f9f"
       },
       {
         "id": "wiki-Resolution_Licensing_policy",
@@ -64,7 +64,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "60fb4886fd0d02f9ea80606a4a9cd39aeea4be00"
+        "snapshotId": "5d91a0df594f146a40a16986ef1976e52b9f4ec1"
       },
       {
         "id": "wiki-Policy_Terms_of_Use",
@@ -80,17 +80,8 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7ce75ef15c882d1d8fa3f454d1e68800f360bc0d"
+        "snapshotId": "a85673191d80524ac7aa4491baa1a2590f3538bc"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Terms_of_Use'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_Donor_SMS_Supplementary_Terms'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_General_Disclaimer'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Resolution:Licensing_policy'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use'"
-      ]
-    }
+    ]
   }
 }
