@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-31T01:18:03.529Z",
+    "date": "2026-12-31T12:43:51.812Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "24fa3d85ea954b9fdd797285304ced1ade204f04"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -29,8 +29,8 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "09b9c5c15b873ed12e755b61be4c57df2dd8429b"
       },
       {
         "id": "hc-en-us-articles-23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users",
@@ -44,11 +44,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "731c13f47af8ef858532b706030789ce72ecc65d"
+        "snapshotId": "38259a296b05c152369ab0b3083036c34f987756"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23511059871252-Content-Moderation-Enforcement-and-Appeals'"
     ]
   }
 }
