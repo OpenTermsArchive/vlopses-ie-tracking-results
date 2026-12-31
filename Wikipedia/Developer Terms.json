@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:17:32.775Z",
+    "date": "2026-12-31T01:04:10.876Z",
     "serviceName": "Wikipedia",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2ae8620b60a357e954c52dac8fe97c34df7d05cc"
+        "snapshotId": "1162f3070d450ae19c11b0ba7d0832917d13527b"
       },
       {
         "id": "wiki-Policy_Terms_of_Use_for_Wikimedia_Maps",
@@ -34,7 +34,7 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c0ec31c3ff9e579bd47e481370e7fec8130832f4"
+        "snapshotId": "b7e4277e4553d650220ee29b09e8f447c47f57e9"
       },
       {
         "id": "wiki-Policy_Wikimedia_Phabricator_Terms_of_Use",
@@ -50,15 +50,8 @@
           ".nomobile"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2ce2da747f118b01c74bc4cb9531ad204f597898"
+        "snapshotId": "36661c3e0b9d83bfab8fcdf490093096ac613d40"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_API_Usage_Guidelines'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use_for_Wikimedia_Maps'",
-        "[fetch] Fetch failed: Network system error ETIMEDOUT occurred when trying to fetch 'https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Phabricator_Terms_of_Use'"
-      ]
-    }
+    ]
   }
 }
