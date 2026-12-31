@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-30T13:15:16.333Z",
+    "date": "2026-12-31T00:28:43.425Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -20,7 +20,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "69bfdd317a63ba39657f7920eea0720bb6508c21"
+        "snapshotId": "3be3a2a1ae3c645d7acc7cd59250bb7e8f50a3a0"
       },
       {
         "id": "policies-data-api-terms",
@@ -38,7 +38,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9685d7491943d6f9f4205b11120b0bd7ee2089bb"
+        "snapshotId": "22813dbd37da82a9b7ccfd69869acf44736c3046"
       },
       {
         "id": "policies-embeds-terms",
@@ -56,7 +56,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3001efaeed0aaf7e75216daf9375dcdb50714bdf"
+        "snapshotId": "44b14f4be05caa3fc7109c2a6f6a2de2009be3a9"
       },
       {
         "id": "docs-devvit_rules",
@@ -96,7 +96,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "68e9a7c327db7bb9d65f231ac094d66ef9cc7759"
+        "snapshotId": "de63c2169f4b188dda10c32d1d3779770d65888b"
       },
       {
         "id": "hc-en-us-articles-26410290525844-Public-Content-Policy",
@@ -118,13 +118,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fb6b01bd157379f97dbba2219f78dc7b767e3c7e"
+        "snapshotId": "8ce1d47e6181bf29fad32e168d9da4f9c75e9eb6"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/26410290525844-Public-Content-Policy'"
-      ]
-    }
+    ]
   }
 }
