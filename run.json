@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-df8ff95c-e29a-445b-b925-df5f737bd7fb",
+  "runId": "ota-run-b74477b1-622d-497a-9720-aec26eb3db41",
   "collectionId": "vlopses-ie",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-31T11:30:12.525Z",
-    "endDate": "2026-12-31T13:25:05.882Z",
+    "startDate": "2026-12-31T23:30:09.621Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "232f1ffbc238bb848cb63fc23219f1b88ae88811",
@@ -14,48 +14,17 @@
     "terms": 273
   },
   "tracked": {
-    "ok": 250,
-    "failed": 17
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 267,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "XNXX",
-        "termsType": "Trackers Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Reddit",
-        "termsType": "Complaints Policy"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "Zalando",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Reddit",
-        "termsType": "Acceptable Use Policy"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 4
+  "transientErrors": 0
 }
