@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2027-01-01T00:29:21.461Z",
+    "date": "2027-01-01T13:14:53.923Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -20,7 +20,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3be3a2a1ae3c645d7acc7cd59250bb7e8f50a3a0"
+        "snapshotId": null
       },
       {
         "id": "policies-data-api-terms",
@@ -38,7 +38,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "22813dbd37da82a9b7ccfd69869acf44736c3046"
+        "snapshotId": null
       },
       {
         "id": "policies-embeds-terms",
@@ -56,7 +56,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "44b14f4be05caa3fc7109c2a6f6a2de2009be3a9"
+        "snapshotId": null
       },
       {
         "id": "docs-devvit_rules",
@@ -74,7 +74,7 @@
           "removeBackToTopLinks"
         ],
         "mimeType": "text/html",
-        "snapshotId": "807fd212c9f398b65cf28690b01242448ae87ffa"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-42728983564564-Responsible-Builder-Policy",
@@ -95,8 +95,8 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b76011e919bf753f9ab6cb9493e246b07cfb3700"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-26410290525844-Public-Content-Policy",
@@ -118,8 +118,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fb908baeac159467408d69bad90dde2ef5aa9068"
+        "snapshotId": "29a5ca3ef9f43403b7c8174209fceb9b170b3162"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/42728983564564-Responsible-Builder-Policy'"
     ]
   }
 }
