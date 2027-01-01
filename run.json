@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-2c4a00f5-d01c-456b-9a3d-8193c1aa31d6",
+  "runId": "ota-run-8b4891c9-665c-4579-b234-f174246ddf71",
   "collectionId": "vlopses-ie",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2027-01-01T11:30:11.457Z",
-    "endDate": "2027-01-01T13:23:35.831Z",
+    "startDate": "2027-01-01T23:30:10.671Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "232f1ffbc238bb848cb63fc23219f1b88ae88811",
@@ -14,59 +14,17 @@
     "terms": 273
   },
   "tracked": {
-    "ok": 246,
-    "failed": 21
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 267,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "Reddit",
-        "termsType": "Developer Terms"
-      },
-      {
-        "serviceId": "Reddit",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Reddit",
-        "termsType": "Acceptable Use Policy"
-      },
-      {
-        "serviceId": "Reddit",
-        "termsType": "Ranking Parameters Description"
-      },
-      {
-        "serviceId": "Reddit",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "XNXX",
-        "termsType": "Terms of Service"
-      }
-    ],
+    "newFailures": [],
+    "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 8
+  "transientErrors": 0
 }
