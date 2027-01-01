@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-31T01:16:58.073Z",
+    "date": "2027-01-01T13:15:20.513Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "19e1f5f9e9f9046dcef0bb610661a53384776781"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031206843156",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "91dd4d3f3c831372468fa983c9127f7c9712daea"
+        "snapshotId": "4554cf1d7e1d915af427463056bf04a303d819c1"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "64ad67981f6ac8381188cdeb063fbc0fd8bdd0b8"
+        "snapshotId": "82bf8941e40fe23f78e57764dcba4f648b764d36"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c537ad87a3d81e2de08c695b7627f083da4575cd"
+        "snapshotId": "6c1f74e24f2b1d99c8c3d23737d233661db1d5a3"
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2df88aab19793633e656b0fe38123626ffebea80"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -125,15 +125,12 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "65aa0bbeafa25e3a80b9057c79ff302235df5c6d"
+        "mimeType": null,
+        "snapshotId": null
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031145215252'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031272792084'"
-      ]
-    }
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031261124884'"
+    ]
   }
 }
