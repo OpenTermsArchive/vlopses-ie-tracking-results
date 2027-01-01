@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-06T01:09:48.609Z",
+    "date": "2027-01-01T01:12:29.923Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "28cc936548f30c776078708058ef113d393723f2"
+        "snapshotId": "0a3f89a3a69b0199e585b63f9e5d2bf0968c7a59"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/data-processing-legal-bases'"
+      ]
+    }
   }
 }
