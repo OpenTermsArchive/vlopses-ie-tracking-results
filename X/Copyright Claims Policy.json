@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-01T13:17:46.187Z",
+    "date": "2027-01-02T01:00:16.951Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -20,13 +20,8 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a230dd4f9ae2b5b825bd43a43676af512c0006ec"
+        "snapshotId": "8e91b8f1c358b98fc61947d2bfdc3650064901f1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/automated-claims-policy'"
-      ]
-    }
+    ]
   }
 }
