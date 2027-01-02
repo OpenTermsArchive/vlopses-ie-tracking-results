@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T13:15:20.513Z",
+    "date": "2027-01-02T00:31:31.917Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "19e1f5f9e9f9046dcef0bb610661a53384776781"
       },
       {
         "id": "hc-en-us-articles-27031206843156",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4554cf1d7e1d915af427463056bf04a303d819c1"
+        "snapshotId": "75e8eea4381926940f42f97d2555ee57641121b3"
       },
       {
         "id": "hc-en-us-articles-27031214413588",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "82bf8941e40fe23f78e57764dcba4f648b764d36"
+        "snapshotId": "de4cac5099fda40c64144e5c39ec954166345244"
       },
       {
         "id": "hc-en-us-articles-27031145215252",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6c1f74e24f2b1d99c8c3d23737d233661db1d5a3"
+        "snapshotId": "bcd8fb6f5e7f8fe8e1e3c65e744c649ce0871c52"
       },
       {
         "id": "hc-en-us-articles-27031272792084",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "106477f11e5af39bc602dbc7b9579185d9b714d4"
       },
       {
         "id": "hc-en-us-articles-27031261124884",
@@ -125,12 +125,9 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "9f72362abdc45964d85e366c2bd9ac5e2f814721"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/27031261124884'"
     ]
   }
 }
