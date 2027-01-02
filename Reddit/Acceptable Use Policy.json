@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2027-01-02T00:39:24.714Z",
+    "date": "2027-01-02T13:16:48.083Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -21,7 +21,7 @@
         ],
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "f21a105cce986283420f9bfb4604e9e300c14754"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043071072-Harassment",
@@ -42,7 +42,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a6bb4c027f520676359175ea324c4812f666c5c0"
+        "snapshotId": "755b7b2e2bbf6ed6b7940efedfb21240ae3a37ec"
       },
       {
         "id": "hc-en-us-articles-360043513151-Violence",
@@ -63,7 +63,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cbe681b93f138c6c5de2fe06762fd7816a76b50b"
+        "snapshotId": "5d9538f711797066b4fba9bc42086b6734c39daf"
       },
       {
         "id": "hc-en-us-articles-360045715951-Hate",
@@ -84,7 +84,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b2a7ff9ff6fb6daaa63dda62d776421e5724051d"
+        "snapshotId": "6a8523729a6bc53b3e2172eb413bcb1b1215407c"
       },
       {
         "id": "hc-en-us-articles-360043504051-Spam",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "93886ba16ad91257bd44a4958a132ddd912df800"
+        "snapshotId": "69273b4be7fe5bebf26c560a533240cf5ea0dfc9"
       },
       {
         "id": "hc-en-us-articles-360043066412-Disrupting-Communities",
@@ -126,7 +126,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "af45da481f4896388c9fd783485b941de4990740"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043066452-Is-posting-someone-s-private-or-personal-information-okay",
@@ -147,7 +147,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f33384e5e03eeb86c8f9bb208292e2178eebb569"
+        "snapshotId": "87dd91bda65778c7a718605a32f25fc1a4ee9b7e"
       },
       {
         "id": "hc-en-us-articles-360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent",
@@ -167,8 +167,8 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "ab2244d61ff9a2e0b3d9e6c14cda25ca05709b9a"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043075352-Do-not-share-sexual-or-suggestive-content-involving-minors-or-engage-in-any-predatory-or-inappropriate-behavior-with-minors",
@@ -189,7 +189,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "523575c46eeb3295d6589039e54ce1c81aaa3972"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-17130615698964-Do-not-share-content-depicting-or-promoting-neglect-physical-or-emotional-abuse-against-minors",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "153fb13dc62a317a0125938d03f51dba61d62787"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-41180423371156-Manipulated-Content-and-Misleading-Behavior",
@@ -231,7 +231,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "368fe32ab9b86c2c97a8d01f29461e11478b722a"
+        "snapshotId": "6cceb586e15a4b93118808dad589abe57dc6045a"
       },
       {
         "id": "hc-en-us-articles-360043075032-Impersonation",
@@ -252,7 +252,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "836c0e28a2799e4f8f9966655db07f2e9985f758"
+        "snapshotId": "06004159a27feeedcd37a24cdcdb8852ef22ae1c"
       },
       {
         "id": "hc-en-us-articles-360043513471-Illegal-or-Prohibited-Transactions",
@@ -273,7 +273,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "44cd54d115e7f09ee3c1bb4f678a577151a1e80d"
+        "snapshotId": "bfe98317d782816fd3926336bccfcd555af70546"
       },
       {
         "id": "hc-en-us-articles-360043075712-External-Links-to-Firearm-or-Ammunition-Vendors",
@@ -294,7 +294,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "681b213231600898b5d531e207bdb1ee8d1b4fa5"
+        "snapshotId": "8ce0015365d4d2dc66d0f90a130868db599f93b7"
       },
       {
         "id": "hc-en-us-articles-360043513691-External-Links-to-Vendors-of-Alcohol-Tobacco-or-Controlled-Substances",
@@ -315,7 +315,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3993d61b726bbc7e208a655605f1135fab395fe5"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043512931-Don-t-break-the-site",
@@ -336,7 +336,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b347489e66e12cb4b553e8b74b628b3b1dc8fb57"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043504811-What-is-ban-evasion",
@@ -357,7 +357,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9a2edc5f76af4b710e9a7d4503984224a2513343"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-360043069012-Quarantined-Communities",
@@ -378,8 +378,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "13fccfa89c5f3cf2bf499ccce0ddeeab2547bf86"
+        "snapshotId": "7d40db28064f18ceed6097d338d19109addd2b67"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/360043513411-Never-Post-Intimate-or-Sexually-Explicit-Media-of-Someone-Without-Their-Consent'"
     ]
   }
 }
