@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-01T00:53:28.676Z",
+    "date": "2027-01-02T01:11:25.365Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -11,8 +11,13 @@
           "#policy-card"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9545d8ecc5507de801b7e92495972d7bb8bbfbbc"
+        "snapshotId": "07a17ddc80565b43e083abf0cc4e8ff17bc08149"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://www.tiktok.com/legal/page/global/copyright-policy/en'"
+      ]
+    }
   }
 }
