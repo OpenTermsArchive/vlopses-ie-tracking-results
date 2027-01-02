@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-10-24T00:06:34.780Z",
+    "date": "2027-01-02T01:11:41.811Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3928c10e309d73a12d2e2d1849cfe1e4ffa33f76"
+        "snapshotId": "02a4409e2705aca0562dc57bbe8503fe535d04e5"
       },
       {
         "id": "en-rules-and-policies-x-services-and-corporate-affiliates",
@@ -31,7 +31,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-services-and-corporate-affiliates'"
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-services-and-corporate-affiliates'"
     ]
   }
 }
