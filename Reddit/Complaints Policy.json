@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2027-01-02T00:40:50.472Z",
+    "date": "2027-01-02T13:16:58.980Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "929082f6e20ba80d507fb8e12215c8a685748d2b"
+        "snapshotId": "0027a2a33d2083f1a8a692e2791f77e9d2f3a293"
       },
       {
         "id": "hc-en-us-articles-23511059871252-Content-Moderation-Enforcement-and-Appeals",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4a49e57324e32ceb6649e3f2c1b901430d9de1a2"
+        "snapshotId": null
       },
       {
         "id": "hc-en-us-articles-23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users",
@@ -43,9 +43,12 @@
           "removeBackToTopLinks"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "8d1f4cc2510ab84472730468dfaaf80c389dab57"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/23512591656212-Digital-Services-Act-DSA-Resolution-options-for-EU-users'"
     ]
   }
 }
