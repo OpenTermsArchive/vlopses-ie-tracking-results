@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-01T13:15:02.072Z",
+    "date": "2027-01-02T00:31:04.980Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -42,13 +42,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c36cb0fc17469022a45e145b22df8a9f5f0d4526"
+        "snapshotId": "c288efa9011934f79856e97691963e4dd6883056"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://support.reddithelp.com/hc/en-us/articles/12793653507860-Guidelines-for-civil-and-non-government-legal-requests-for-account-information'"
-      ]
-    }
+    ]
   }
 }
