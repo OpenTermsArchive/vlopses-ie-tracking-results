@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-28T00:51:20.047Z",
+    "date": "2027-01-02T13:20:31.335Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9158539c6c0236a35da6b1cbaff2797ce7eca083"
+        "snapshotId": "9b4b9806fec2d27c11e3437b6278d108e88396ae"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9af97985483f5c5d13c23e703a616635e05e3c37"
+        "snapshotId": "9b61680b0536b7f1c598400b396a2d7bb7fb9ca6"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -172,6 +172,12 @@
         "mimeType": "text/html",
         "snapshotId": "f24658b73cebd3d38391248c9ffab0db37c22ba4"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/fyf-standards?cgversion=2025H2update'",
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/enforcement/?cgversion=2025H2update'"
+      ]
+    }
   }
 }
